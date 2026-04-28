@@ -1,0 +1,14 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
+
+# Output
+results/
+
+# Data (optional, if you don't want to upload large data files)
+# data/
+
+# OS specific
+.DS_Store
+Thumbs.db

@@ -1,0 +1,133 @@
+node	omic	delta_degree_delta_Positive	delta_degree_delta_Negative	delta_CI_delta_Positive	delta_CI_delta_Negative
+Bacteroides_uniformis	Microbime	-22	-8	-0.814599584752548	-0.207431291533969
+Firmicutes_bacterium_CAG_95	Microbime	1	-4	0.0335757450193128	-0.130275934549933
+Butyricimonas_virosa	Microbime	-16	-12	-0.591177697177766	-0.31426091275299
+Odoribacter_splanchnicus	Microbime	-7	-13	-0.248991248529782	-0.381279469997779
+Alistipes_indistinctus	Microbime	-1	-6	-0.0328733665592925	-0.139843007594248
+Alistipes_shahii	Microbime	-1	-13	-0.0330939430951699	-0.347862899489201
+Intestinimonas_butyriciproducens	Microbime	8	-2	0.289853582609713	-0.065683495716625
+Eubacterium_eligens	Microbime	3	-9	0.102061935928365	-0.233334526442522
+Blautia_wexlerae	Microbime	-15	-1	-0.632392126725609	-0.0237270925555313
+Ruminococcus_gnavus	Microbime	-5	4	-0.356362818360585	0.0897001785565888
+Oscillibacter_sp_57_20	Microbime	-3	-10	-0.104900575177247	-0.284490846195364
+Klebsiella_quasipneumoniae	Microbime	1	-1	0.0350268806949334	-0.0229449618933906
+Klebsiella_variicola	Microbime	7	4	0.22910784870693	0.1136949976946
+Barnesiella_intestinihominis	Microbime	0	-2	-0.0131466544485708	-0.0502807651855245
+Escherichia_coli	Microbime	-4	-1	-0.174763569543524	-0.020318138039124
+Butyricimonas_synergistica	Microbime	9	-6	0.346637947291727	-0.148024643803087
+Streptococcus_australis	Microbime	-1	-2	-0.0329406952595238	-0.0559563364728481
+Lachnospira_pectinoschiza	Microbime	2	6	0.054498756491638	0.143237620201072
+Dialister_sp_CAG_357	Microbime	9	0	0.317017037764952	0.0015834861064351
+Bacteroides_salyersiae	Microbime	-2	2	-0.0706277435184041	0.030666195302244
+Agathobaculum_butyriciproducens	Microbime	-1	-1	-0.051852118252062	-0.0234334293960097
+Phascolarctobacterium_faecium	Microbime	0	-6	0.000228544937563996	-0.151046824008267
+Enterobacter_cloacae_complex	Microbime	-2	6	-0.0768882251586341	0.14044629742466
+Bacteroides_thetaiotaomicron	Microbime	-2	-4	-0.0860402342372212	-0.0980394382843091
+Bacteroides_xylanisolvens	Microbime	7	6	0.234817254439969	0.154224398186482
+Eubacterium_sp_CAG_274	Microbime	3	1	0.102716364505449	0.0263625332398659
+Triglycerides-cluster1	Metabolic	-3	-7	-0.275173846812203	-0.225061771246676
+Triglycerides-cluster2	Metabolic	-2	-2	-0.243295467118418	-0.08489407317453
+Diglycerides-cluster1	Metabolic	-1	-5	-0.130340321204734	-0.138880073145857
+Lysophosphatidylcholines-cluster1	Metabolic	2	-6	0.028996157973372	-0.154428733795346
+Phosphatidylcholines-cluster5	Metabolic	-1	8	-0.087525940255633	0.159667578769083
+Phosphatidylcholines-cluster7	Metabolic	7	8	0.312028245894105	0.256061087093833
+Triglycerides-cluster3	Metabolic	3	4	0.025781663159995	0.080521504523046
+Ala-Aminoacids	Metabolic	0	-6	0.043495962476075	-0.152331276386158
+Phosphatidylcholines-cluster6	Metabolic	-2	-14	-0.128634150274592	-0.409999571475478
+Pro-Aminoacids	Metabolic	0	-1	-0.0013865704403318	-0.0247662126290456
+Lac-Carboxylic Acids	Metabolic	-2	-2	-0.0951675295099105	-0.0462905352527273
+Sphingomyelins-cluster1	Metabolic	-4	-3	-0.151708234182279	-0.0741139905784036
+ProBetaine-Aminoacids Related	Metabolic	2	0	0.0571373116376005	-0.0059301660526909
+Sphingomyelins-cluster2	Metabolic	-1	-2	-0.0375637160662755	-0.0487484766881795
+AABA-Aminoacids Related	Metabolic	-3	6	-0.139854216282448	0.144588556652633
+Phosphatidylcholines-cluster8	Metabolic	4	-4	0.137847154438726	-0.111675982899197
+Sphingomyelins-cluster3	Metabolic	3	-2	0.0893978880296495	-0.0473126213106409
+Tyr-Aminoacids	Metabolic	7	3	0.261731343421103	0.0825488366050288
+Triglycerides-cluster4	Metabolic	4	4	0.102076103459213	0.132382664408997
+Glu-Aminoacids	Metabolic	-3	1	-0.151214651263144	0.00879709393848099
+Gln-Aminoacids	Metabolic	1	0	0.0313329736741419	0
+Val-Aminoacids	Metabolic	5	3	0.178496181188724	0.061094774030865
+HCys-Aminoacids Related	Metabolic	-1	-2	-0.0423077015593876	-0.0559147988977473
+Hex3Cer(d18:1/24:1)-Glycosylceramides	Metabolic	5	-6	0.183907958753767	-0.147179647623251
+H1-Sugars	Metabolic	5	3	0.159306044307683	0.0909499505255299
+Hex3Cer(d18:1/16:0)-Glycosylceramides	Metabolic	2	-4	0.091341786136944	-0.101884801579411
+Choline-Vitamins & Cofactors	Metabolic	-4	1	-0.136502497641123	0.0240062117965186
+Cortisol-Hormones	Metabolic	1	-2	0.0279885947402592	-0.0459923032191127
+Cholesteryl.esters-cluster1	Metabolic	4	14	0.166907765385505	0.368736858017147
+Diglycerides-cluster2	Metabolic	-1	-6	-0.172060491914624	-0.194224869662802
+Phosphatidylcholines-cluster4	Metabolic	3	-3	0.158236286834918	-0.00338681720771095
+Dihexosylceramides-cluster2	Metabolic	2	-13	0.0567490266133851	-0.321428649143496
+CD8+ Tcm	TransBTM	-4	-1	-0.148930583032502	-0.015707122961443
+platelet activation	TransBTM	-1	17	-0.032494886605978	0.5371604120033
+KLF12 targets network	TransBTM	-3	15	-0.109416763555802	0.437977699491766
+cell adhesion	TransBTM	-4	-2	-0.140387359714004	-0.056012053311158
+transmembrane transport (I)	TransBTM	1	4	0.0342718660402136	0.110144079150414
+enriched in cell cycle	TransBTM	-2	2	-0.0695194679303199	0.047232101376379
+proteasome	TransBTM	8	-10	0.290047475990148	-0.26092008439794
+spliceosome	TransBTM	7	-4	0.190223063696702	-0.098925920210753
+Mast cells	TransBTM	-5	-2	-0.179270752536981	-0.158620107513696
+Macrophages	TransBTM	-3	-6	-0.113035222634654	-0.149972953013152
+Eosinophils	TransBTM	-2	7	-0.0814541193584062	0.176101347629439
+myeloid cell enriched receptors and transporters	TransBTM	-4	-1	-0.151252282447646	-0.018972879828718
+enriched in T cells	TransBTM	6	-3	0.164813851837647	-0.0760297742328744
+T cell activation	TransBTM	7	-2	0.227629654635315	-0.0486058372287759
+T cell differentiation	TransBTM	4	0	0.061887404960193	-0.006449168211735
+endoplasmic reticulum	TransBTM	-1	3	-0.031403575633321	0.063405080744315
+heme biosynthesis (I)	TransBTM	-1	-1	-0.0394800598049482	-0.0275996224028407
+CD8+ Tem	TransBTM	-1	-2	-0.0254313718941014	-0.0530883269701466
+TLR and inflammatory signaling	TransBTM	-3	4	-0.110242864463626	0.099659864295533
+enriched in neutrophils	TransBTM	-3	3	-0.106288862485908	0.074208792901899
+enriched in activated dendritic cells/monocytes	TransBTM	-3	3	-0.107890987565968	0.106276999377537
+enriched in antigen presentation (II)	TransBTM	1	-3	0.0267594016933563	-0.0679906594617859
+recruitment of neutrophils	TransBTM	1	-4	0.0467618202847816	-0.131311321890071
+enriched in dendritic cells	TransBTM	0	3	0.012706787215252	0.071473852904135
+Macrophages M1	TransBTM	-2	10	-0.0737173045121369	0.241404818150357
+Monocytes	TransBTM	-1	0	-0.0482008347224147	0.0034136278762221
+enriched in B cells	TransBTM	12	-1	0.521385256753224	-0.027380031885707
+integrin cell surface interactions (I)	TransBTM	-9	3	-0.327214592542828	0.084277248480194
+lysosomal/endosomal proteins	TransBTM	-3	6	-0.118473932819132	0.148485810678899
+respiratory electron transport chain (mitochondrion)	TransBTM	1	-10	-0.076606293314968	-0.245795574168878
+Monocytes NC	TransBTM	-1	13	-0.0335831544804073	0.350873698306279
+regulation of signal transduction	TransBTM	0	10	-0.0019635102383548	0.281961766935821
+enriched in NK cells (I)	TransBTM	2	-2	0.065684570208558	-0.0494443472064367
+enriched in myeloid cells and monocytes	TransBTM	1	2	0.0394421098444773	0.04102109453303
+translation initiation factor 3 complex	TransBTM	4	-2	0.039130434782609	-0.056049066185358
+Monocytes C	TransBTM	0	2	-0.0036442445604661	0.047224636446326
+blood coagulation	TransBTM	0	1	0.00570625101661469	0.041790256662432
+suppression of MAPK signaling	TransBTM	0	5	-0.004925162928136	0.136995010280424
+enriched in monocytes	TransBTM	1	0	0.0375135887065039	0.022940090638707
+extracellular matrix (II)	TransBTM	-2	0	-0.073011194491218	-0.000939285470828801
+inflammasome receptors and signaling	TransBTM	2	-7	0.0626688508675088	-0.191650548547685
+antiviral IFN signature	TransBTM	1	-3	0.039541722128753	-0.018899448886117
+enriched in activated dendritic cells (II)	TransBTM	3	1	0.110173926896963	0.05563918046164
+enriched in membrane proteins	TransBTM	-4	-2	-0.151627118345975	-0.0499914491067175
+type I interferon response	TransBTM	0	-2	0.011660823217104	-0.024451319797979
+MHC-TLR7-TLR8 cluster	TransBTM	-1	-1	-0.0346822367464469	-0.0250091476233534
+innate antiviral response	TransBTM	3	1	0.118036423532957	0.052071811599746
+Memory B-cells	TransBTM	8	0	0.337397788335133	-0.0076844314694347
+CD8+ naive T-cells	TransBTM	3	1	0.020754120089118	0.0225211409938682
+mitotic cell cycle in stimulated CD4 T cells	TransBTM	-2	-5	-0.0805345547728295	-0.121778532387823
+Myeloid-derived suppressor cell	TransBTM	2	-4	0.0700583626540791	-0.101265763033108
+transcription regulation in cell development	TransBTM	0	4	0	0.103712454372557
+Ceramides-cluster1	Metabolic	2	14	0.127960835322489	0.500483930999687
+Cholesteryl.esters-cluster3	Metabolic	2	-4	0.074725248666233	-0.080117429475769
+Phosphatidylcholines-cluster1	Metabolic	8	-4	0.281976937312474	-0.099972964673347
+Phosphatidylcholines-cluster10	Metabolic	10	12	0.383947471619987	0.322597814513212
+Ser-Aminoacids	Metabolic	1	-3	0.0373407574864929	-0.0813875431685769
+B-cells	TransBTM	3	-2	0.119784245627718	-0.0494749761286672
+Plasma cells	TransBTM	1	-3	0.038882401388638	-0.0799192305038756
+Actinomyces_sp_ICM47	Microbime	4	10	0.141867450580107	0.26394389647847
+Bacteroides_cellulosilyticus	Microbime	-5	-9	-0.190468464535052	-0.230810058744378
+Bacteroides_intestinalis	Microbime	-4	-7	-0.125020595779044	-0.16315334382084
+Bacteroides_nordii	Microbime	2	1	0.0735564968264694	0.0166439864980006
+Alistipes_finegoldii	Microbime	-1	0	-0.032489423707221	0
+Gemella_sanguinis	Microbime	-2	0	-0.0702483336617725	-0.0028416083393812
+Coprococcus_comes	Microbime	1	0	0.0323637424880107	0
+Eubacterium_rectale	Microbime	-2	3	-0.0810604290555439	0.070808283071931
+Collinsella_aerofaciens	Microbime	3	0	0.119263476638257	-0.000345058084547989
+Eubacterium_ramulus	Microbime	-1	0	-0.034008166175985	0
+Eisenbergiella_tayi	Microbime	2	0	0.0800411236530503	0.0023103033913629
+Megasphaera_elsdenii	Microbime	-4	0	-0.147936397308322	0
+Romboutsia_ilealis	Microbime	5	3	0.162999169517815	0.0700562498328717
+Klebsiella_pneumoniae	Microbime	0	5	0	0.121021540280345
+Arg-Aminoacids	Metabolic	5	1	0.186286802742407	0.023326230341194

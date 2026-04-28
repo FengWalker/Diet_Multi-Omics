@@ -1,0 +1,60 @@
+node	omic	name	value	psneg	para_prex	type	labs_type
+Hex3Cer(d18:1/16:0)-Glycosylceramides	Metabolic	delta_Positive	0.091341786136944	1	combined_importance	Lipids	Lipids|Hex3Cer(d18:1/16:0)-Glycosylceramides
+Triglycerides-cluster4	Metabolic	delta_Positive	0.102076103459213	1	combined_importance	Lipids	Lipids|Triglycerides-cluster4
+Ceramides-cluster1	Metabolic	delta_Positive	0.127960835322489	1	combined_importance	Lipids	Lipids|Ceramides-cluster1
+Phosphatidylcholines-cluster8	Metabolic	delta_Positive	0.137847154438726	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster8
+Phosphatidylcholines-cluster4	Metabolic	delta_Positive	0.158236286834918	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster4
+H1-Sugars	Metabolic	delta_Positive	0.159306044307683	1	combined_importance	Small molecules	Small molecules|H1-Sugars
+Cholesteryl.esters-cluster1	Metabolic	delta_Positive	0.166907765385505	1	combined_importance	Lipids	Lipids|Cholesteryl.esters-cluster1
+Val-Aminoacids	Metabolic	delta_Positive	0.178496181188724	1	combined_importance	Small molecules	Small molecules|Val-Aminoacids
+Hex3Cer(d18:1/24:1)-Glycosylceramides	Metabolic	delta_Positive	0.183907958753767	1	combined_importance	Lipids	Lipids|Hex3Cer(d18:1/24:1)-Glycosylceramides
+Arg-Aminoacids	Metabolic	delta_Positive	0.186286802742407	1	combined_importance	Small molecules	Small molecules|Arg-Aminoacids
+Tyr-Aminoacids	Metabolic	delta_Positive	0.261731343421103	1	combined_importance	Small molecules	Small molecules|Tyr-Aminoacids
+Phosphatidylcholines-cluster1	Metabolic	delta_Positive	0.281976937312474	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster1
+Phosphatidylcholines-cluster7	Metabolic	delta_Positive	0.312028245894105	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster7
+Phosphatidylcholines-cluster10	Metabolic	delta_Positive	0.383947471619987	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster10
+Eubacterium_eligens	Microbime	delta_Positive	0.102061935928365	1	combined_importance	Firmicutes	Firmicutes|Eubacterium_eligens
+Eubacterium_sp_CAG_274	Microbime	delta_Positive	0.102716364505449	1	combined_importance	Firmicutes	Firmicutes|Eubacterium_sp_CAG_274
+Collinsella_aerofaciens	Microbime	delta_Positive	0.119263476638257	1	combined_importance	Actinobacteria	Actinobacteria|Collinsella_aerofaciens
+Actinomyces_sp_ICM47	Microbime	delta_Positive	0.141867450580107	1	combined_importance	Actinobacteria	Actinobacteria|Actinomyces_sp_ICM47
+Romboutsia_ilealis	Microbime	delta_Positive	0.162999169517815	1	combined_importance	Firmicutes	Firmicutes|Romboutsia_ilealis
+Klebsiella_variicola	Microbime	delta_Positive	0.22910784870693	1	combined_importance	Proteobacteria	Proteobacteria|Klebsiella_variicola
+Bacteroides_xylanisolvens	Microbime	delta_Positive	0.234817254439969	1	combined_importance	Bacteroidetes	Bacteroidetes|Bacteroides_xylanisolvens
+Intestinimonas_butyriciproducens	Microbime	delta_Positive	0.289853582609713	1	combined_importance	Firmicutes	Firmicutes|Intestinimonas_butyriciproducens
+Dialister_sp_CAG_357	Microbime	delta_Positive	0.317017037764952	1	combined_importance	Firmicutes	Firmicutes|Dialister_sp_CAG_357
+Butyricimonas_synergistica	Microbime	delta_Positive	0.346637947291727	1	combined_importance	Bacteroidetes	Bacteroidetes|Butyricimonas_synergistica
+enriched in activated dendritic cells (II)	TransBTM	delta_Positive	0.110173926896963	1	combined_importance	Immunity pathway	Immunity pathway|enriched in activated dendritic cells (II)
+innate antiviral response	TransBTM	delta_Positive	0.118036423532957	1	combined_importance	Immunity pathway	Immunity pathway|innate antiviral response
+B-cells	TransBTM	delta_Positive	0.119784245627718	1	combined_importance	Immunity pathway	Immunity pathway|B-cells
+enriched in T cells	TransBTM	delta_Positive	0.164813851837647	1	combined_importance	Immunity pathway	Immunity pathway|enriched in T cells
+spliceosome	TransBTM	delta_Positive	0.190223063696702	1	combined_importance	Other pathway	Other pathway|spliceosome
+T cell activation	TransBTM	delta_Positive	0.227629654635315	1	combined_importance	Immunity pathway	Immunity pathway|T cell activation
+proteasome	TransBTM	delta_Positive	0.290047475990148	1	combined_importance	Other pathway	Other pathway|proteasome
+Memory B-cells	TransBTM	delta_Positive	0.337397788335133	1	combined_importance	Immunity pathway	Immunity pathway|Memory B-cells
+enriched in B cells	TransBTM	delta_Positive	0.521385256753224	1	combined_importance	Immunity pathway	Immunity pathway|enriched in B cells
+H1-Sugars	Metabolic	delta_Negative	0.0909499505255299	1	combined_importance	Small molecules	Small molecules|H1-Sugars
+Triglycerides-cluster4	Metabolic	delta_Negative	0.132382664408997	1	combined_importance	Lipids	Lipids|Triglycerides-cluster4
+AABA-Aminoacids Related	Metabolic	delta_Negative	0.144588556652633	1	combined_importance	Small molecules	Small molecules|AABA-Aminoacids Related
+Phosphatidylcholines-cluster5	Metabolic	delta_Negative	0.159667578769083	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster5
+Phosphatidylcholines-cluster7	Metabolic	delta_Negative	0.256061087093833	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster7
+Phosphatidylcholines-cluster10	Metabolic	delta_Negative	0.322597814513212	1	combined_importance	Lipids	Lipids|Phosphatidylcholines-cluster10
+Cholesteryl.esters-cluster1	Metabolic	delta_Negative	0.368736858017147	1	combined_importance	Lipids	Lipids|Cholesteryl.esters-cluster1
+Ceramides-cluster1	Metabolic	delta_Negative	0.500483930999687	1	combined_importance	Lipids	Lipids|Ceramides-cluster1
+Klebsiella_variicola	Microbime	delta_Negative	0.1136949976946	1	combined_importance	Proteobacteria	Proteobacteria|Klebsiella_variicola
+Klebsiella_pneumoniae	Microbime	delta_Negative	0.121021540280345	1	combined_importance	Proteobacteria	Proteobacteria|Klebsiella_pneumoniae
+Enterobacter_cloacae_complex	Microbime	delta_Negative	0.14044629742466	1	combined_importance	Proteobacteria	Proteobacteria|Enterobacter_cloacae_complex
+Lachnospira_pectinoschiza	Microbime	delta_Negative	0.143237620201072	1	combined_importance	Firmicutes	Firmicutes|Lachnospira_pectinoschiza
+Bacteroides_xylanisolvens	Microbime	delta_Negative	0.154224398186482	1	combined_importance	Bacteroidetes	Bacteroidetes|Bacteroides_xylanisolvens
+Actinomyces_sp_ICM47	Microbime	delta_Negative	0.26394389647847	1	combined_importance	Actinobacteria	Actinobacteria|Actinomyces_sp_ICM47
+TLR and inflammatory signaling	TransBTM	delta_Negative	0.099659864295533	1	combined_importance	Immunity pathway	Immunity pathway|TLR and inflammatory signaling
+transcription regulation in cell development	TransBTM	delta_Negative	0.103712454372557	1	combined_importance	Other pathway	Other pathway|transcription regulation in cell development
+enriched in activated dendritic cells/monocytes	TransBTM	delta_Negative	0.106276999377537	1	combined_importance	Immunity pathway	Immunity pathway|enriched in activated dendritic cells/monocytes
+transmembrane transport (I)	TransBTM	delta_Negative	0.110144079150414	1	combined_importance	Other pathway	Other pathway|transmembrane transport (I)
+suppression of MAPK signaling	TransBTM	delta_Negative	0.136995010280424	1	combined_importance	Other pathway	Other pathway|suppression of MAPK signaling
+lysosomal/endosomal proteins	TransBTM	delta_Negative	0.148485810678899	1	combined_importance	Other pathway	Other pathway|lysosomal/endosomal proteins
+Eosinophils	TransBTM	delta_Negative	0.176101347629439	1	combined_importance	Immunity pathway	Immunity pathway|Eosinophils
+Macrophages M1	TransBTM	delta_Negative	0.241404818150357	1	combined_importance	Immunity pathway	Immunity pathway|Macrophages M1
+regulation of signal transduction	TransBTM	delta_Negative	0.281961766935821	1	combined_importance	Other pathway	Other pathway|regulation of signal transduction
+Monocytes NC	TransBTM	delta_Negative	0.350873698306279	1	combined_importance	Immunity pathway	Immunity pathway|Monocytes NC
+KLF12 targets network	TransBTM	delta_Negative	0.437977699491766	1	combined_importance	Other pathway	Other pathway|KLF12 targets network
+platelet activation	TransBTM	delta_Negative	0.5371604120033	1	combined_importance	Other pathway	Other pathway|platelet activation

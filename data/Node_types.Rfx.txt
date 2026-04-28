@@ -1,0 +1,1149 @@
+ID	nodeInSigfile	Type	Omic
+Actinomyces_odontolyticus	Actinomyces_odontolyticus	Spec	Microb
+Actinomyces_sp_HMSC035G02	Actinomyces_sp_HMSC035G02	Spec	Microb
+Actinomyces_sp_ICM47	Actinomyces_sp_ICM47	Spec	Microb
+Actinomyces_sp_S6_Spd3	Actinomyces_sp_S6_Spd3	Spec	Microb
+Bifidobacterium_adolescentis	Bifidobacterium_adolescentis	Spec	Microb
+Bifidobacterium_bifidum	Bifidobacterium_bifidum	Spec	Microb
+Bifidobacterium_longum	Bifidobacterium_longum	Spec	Microb
+Bifidobacterium_pseudocatenulatum	Bifidobacterium_pseudocatenulatum	Spec	Microb
+Rothia_mucilaginosa	Rothia_mucilaginosa	Spec	Microb
+Collinsella_aerofaciens	Collinsella_aerofaciens	Spec	Microb
+Collinsella_intestinalis	Collinsella_intestinalis	Spec	Microb
+Collinsella_stercoris	Collinsella_stercoris	Spec	Microb
+Adlercreutzia_equolifaciens	Adlercreutzia_equolifaciens	Spec	Microb
+Asaccharobacter_celatus	Asaccharobacter_celatus	Spec	Microb
+Eggerthella_lenta	Eggerthella_lenta	Spec	Microb
+Gordonibacter_pamelaeae	Gordonibacter_pamelaeae	Spec	Microb
+Bacteroides_caccae	Bacteroides_caccae	Spec	Microb
+Bacteroides_cellulosilyticus	Bacteroides_cellulosilyticus	Spec	Microb
+Bacteroides_clarus	Bacteroides_clarus	Spec	Microb
+Bacteroides_coprocola	Bacteroides_coprocola	Spec	Microb
+Bacteroides_dorei	Bacteroides_dorei	Spec	Microb
+Bacteroides_eggerthii	Bacteroides_eggerthii	Spec	Microb
+Bacteroides_faecis	Bacteroides_faecis	Spec	Microb
+Bacteroides_finegoldii	Bacteroides_finegoldii	Spec	Microb
+Bacteroides_fragilis	Bacteroides_fragilis	Spec	Microb
+Bacteroides_galacturonicus	Bacteroides_galacturonicus	Spec	Microb
+Bacteroides_intestinalis	Bacteroides_intestinalis	Spec	Microb
+Bacteroides_massiliensis	Bacteroides_massiliensis	Spec	Microb
+Bacteroides_nordii	Bacteroides_nordii	Spec	Microb
+Bacteroides_ovatus	Bacteroides_ovatus	Spec	Microb
+Bacteroides_plebeius	Bacteroides_plebeius	Spec	Microb
+Bacteroides_salyersiae	Bacteroides_salyersiae	Spec	Microb
+Bacteroides_stercoris	Bacteroides_stercoris	Spec	Microb
+Bacteroides_thetaiotaomicron	Bacteroides_thetaiotaomicron	Spec	Microb
+Bacteroides_uniformis	Bacteroides_uniformis	Spec	Microb
+Bacteroides_vulgatus	Bacteroides_vulgatus	Spec	Microb
+Bacteroides_xylanisolvens	Bacteroides_xylanisolvens	Spec	Microb
+Barnesiella_intestinihominis	Barnesiella_intestinihominis	Spec	Microb
+Coprobacter_fastidiosus	Coprobacter_fastidiosus	Spec	Microb
+Coprobacter_secundus	Coprobacter_secundus	Spec	Microb
+Butyricimonas_synergistica	Butyricimonas_synergistica	Spec	Microb
+Butyricimonas_virosa	Butyricimonas_virosa	Spec	Microb
+Odoribacter_splanchnicus	Odoribacter_splanchnicus	Spec	Microb
+Paraprevotella_clara	Paraprevotella_clara	Spec	Microb
+Paraprevotella_xylaniphila	Paraprevotella_xylaniphila	Spec	Microb
+Prevotella_copri	Prevotella_copri	Spec	Microb
+Alistipes_finegoldii	Alistipes_finegoldii	Spec	Microb
+Alistipes_indistinctus	Alistipes_indistinctus	Spec	Microb
+Alistipes_putredinis	Alistipes_putredinis	Spec	Microb
+Alistipes_shahii	Alistipes_shahii	Spec	Microb
+Parabacteroides_distasonis	Parabacteroides_distasonis	Spec	Microb
+Parabacteroides_goldsteinii	Parabacteroides_goldsteinii	Spec	Microb
+Parabacteroides_gordonii	Parabacteroides_gordonii	Spec	Microb
+Parabacteroides_johnsonii	Parabacteroides_johnsonii	Spec	Microb
+Parabacteroides_merdae	Parabacteroides_merdae	Spec	Microb
+Gemella_sanguinis	Gemella_sanguinis	Spec	Microb
+Lactobacillus_rogosae	Lactobacillus_rogosae	Spec	Microb
+Streptococcus_australis	Streptococcus_australis	Spec	Microb
+Streptococcus_infantis	Streptococcus_infantis	Spec	Microb
+Streptococcus_mitis	Streptococcus_mitis	Spec	Microb
+Streptococcus_oralis	Streptococcus_oralis	Spec	Microb
+Streptococcus_parasanguinis	Streptococcus_parasanguinis	Spec	Microb
+Streptococcus_salivarius	Streptococcus_salivarius	Spec	Microb
+Streptococcus_sanguinis	Streptococcus_sanguinis	Spec	Microb
+Streptococcus_sp_A12	Streptococcus_sp_A12	Spec	Microb
+Streptococcus_thermophilus	Streptococcus_thermophilus	Spec	Microb
+Streptococcus_vestibularis	Streptococcus_vestibularis	Spec	Microb
+Catabacter_hongkongensis	Catabacter_hongkongensis	Spec	Microb
+Christensenella_minuta	Christensenella_minuta	Spec	Microb
+Clostridium_bolteae_CAG_59	Clostridium_bolteae_CAG_59	Spec	Microb
+Clostridium_disporicum	Clostridium_disporicum	Spec	Microb
+Clostridium_perfringens	Clostridium_perfringens	Spec	Microb
+Clostridium_sp_CAG_242	Clostridium_sp_CAG_242	Spec	Microb
+Clostridium_sp_CAG_253	Clostridium_sp_CAG_253	Spec	Microb
+Clostridium_sp_CAG_299	Clostridium_sp_CAG_299	Spec	Microb
+Clostridium_sp_CAG_58	Clostridium_sp_CAG_58	Spec	Microb
+Hungatella_hathewayi	Hungatella_hathewayi	Spec	Microb
+Intestinimonas_butyriciproducens	Intestinimonas_butyriciproducens	Spec	Microb
+Lawsonibacter_asaccharolyticus	Lawsonibacter_asaccharolyticus	Spec	Microb
+Eubacterium_dolichum_CAG_375	Eubacterium_dolichum_CAG_375	Spec	Microb
+Eubacterium_eligens	Eubacterium_eligens	Spec	Microb
+Eubacterium_hallii	Eubacterium_hallii	Spec	Microb
+Eubacterium_ramulus	Eubacterium_ramulus	Spec	Microb
+Eubacterium_sp_CAG_180	Eubacterium_sp_CAG_180	Spec	Microb
+Eubacterium_sp_CAG_251	Eubacterium_sp_CAG_251	Spec	Microb
+Eubacterium_sp_CAG_274	Eubacterium_sp_CAG_274	Spec	Microb
+Eubacterium_sp_CAG_38	Eubacterium_sp_CAG_38	Spec	Microb
+Eubacterium_sp_OM08_24	Eubacterium_sp_OM08_24	Spec	Microb
+Eubacterium_ventriosum	Eubacterium_ventriosum	Spec	Microb
+Anaerostipes_hadrus	Anaerostipes_hadrus	Spec	Microb
+Anaerotignum_lactatifermentans	Anaerotignum_lactatifermentans	Spec	Microb
+Blautia_hansenii	Blautia_hansenii	Spec	Microb
+Blautia_obeum	Blautia_obeum	Spec	Microb
+Blautia_sp_CAG_257	Blautia_sp_CAG_257	Spec	Microb
+Blautia_wexlerae	Blautia_wexlerae	Spec	Microb
+Ruminococcus_gnavus	Ruminococcus_gnavus	Spec	Microb
+Ruminococcus_torques	Ruminococcus_torques	Spec	Microb
+Coprococcus_catus	Coprococcus_catus	Spec	Microb
+Coprococcus_comes	Coprococcus_comes	Spec	Microb
+Coprococcus_eutactus	Coprococcus_eutactus	Spec	Microb
+Dorea_formicigenerans	Dorea_formicigenerans	Spec	Microb
+Dorea_longicatena	Dorea_longicatena	Spec	Microb
+Eisenbergiella_massiliensis	Eisenbergiella_massiliensis	Spec	Microb
+Eisenbergiella_tayi	Eisenbergiella_tayi	Spec	Microb
+Fusicatenibacter_saccharivorans	Fusicatenibacter_saccharivorans	Spec	Microb
+Clostridium_aldenense	Clostridium_aldenense	Spec	Microb
+Clostridium_asparagiforme	Clostridium_asparagiforme	Spec	Microb
+Clostridium_bolteae	Clostridium_bolteae	Spec	Microb
+Clostridium_citroniae	Clostridium_citroniae	Spec	Microb
+Clostridium_clostridioforme	Clostridium_clostridioforme	Spec	Microb
+Clostridium_lavalense	Clostridium_lavalense	Spec	Microb
+Clostridium_symbiosum	Clostridium_symbiosum	Spec	Microb
+Eubacterium_rectale	Eubacterium_rectale	Spec	Microb
+Lachnospira_pectinoschiza	Lachnospira_pectinoschiza	Spec	Microb
+Roseburia_faecis	Roseburia_faecis	Spec	Microb
+Roseburia_hominis	Roseburia_hominis	Spec	Microb
+Roseburia_intestinalis	Roseburia_intestinalis	Spec	Microb
+Roseburia_inulinivorans	Roseburia_inulinivorans	Spec	Microb
+Roseburia_sp_CAG_303	Roseburia_sp_CAG_303	Spec	Microb
+Roseburia_sp_CAG_471	Roseburia_sp_CAG_471	Spec	Microb
+Sellimonas_intestinalis	Sellimonas_intestinalis	Spec	Microb
+Tyzzerella_nexilis	Tyzzerella_nexilis	Spec	Microb
+Oscillibacter_sp_57_20	Oscillibacter_sp_57_20	Spec	Microb
+Oscillibacter_sp_CAG_241	Oscillibacter_sp_CAG_241	Spec	Microb
+Intestinibacter_bartlettii	Intestinibacter_bartlettii	Spec	Microb
+Romboutsia_ilealis	Romboutsia_ilealis	Spec	Microb
+Agathobaculum_butyriciproducens	Agathobaculum_butyriciproducens	Spec	Microb
+Anaeromassilibacillus_sp_An250	Anaeromassilibacillus_sp_An250	Spec	Microb
+Anaerotruncus_colihominis	Anaerotruncus_colihominis	Spec	Microb
+Faecalibacterium_prausnitzii	Faecalibacterium_prausnitzii	Spec	Microb
+Flavonifractor_plautii	Flavonifractor_plautii	Spec	Microb
+Gemmiger_formicilis	Gemmiger_formicilis	Spec	Microb
+Harryflintia_acetispora	Harryflintia_acetispora	Spec	Microb
+Clostridium_leptum	Clostridium_leptum	Spec	Microb
+Clostridium_methylpentosum	Clostridium_methylpentosum	Spec	Microb
+Eubacterium_siraeum	Eubacterium_siraeum	Spec	Microb
+Ruminococcaceae_bacterium_D5	Ruminococcaceae_bacterium_D5	Spec	Microb
+Ruminococcus_bicirculans	Ruminococcus_bicirculans	Spec	Microb
+Ruminococcus_bromii	Ruminococcus_bromii	Spec	Microb
+Ruminococcus_callidus	Ruminococcus_callidus	Spec	Microb
+Ruminococcus_lactaris	Ruminococcus_lactaris	Spec	Microb
+Ruthenibacterium_lactatiformans	Ruthenibacterium_lactatiformans	Spec	Microb
+Absiella_dolichum	Absiella_dolichum	Spec	Microb
+Coprobacillus_cateniformis	Coprobacillus_cateniformis	Spec	Microb
+Dielma_fastidiosa	Dielma_fastidiosa	Spec	Microb
+Clostridium_innocuum	Clostridium_innocuum	Spec	Microb
+Clostridium_spiroforme	Clostridium_spiroforme	Spec	Microb
+Erysipelatoclostridium_ramosum	Erysipelatoclostridium_ramosum	Spec	Microb
+Holdemanella_biformis	Holdemanella_biformis	Spec	Microb
+Holdemania_filiformis	Holdemania_filiformis	Spec	Microb
+Turicibacter_sanguinis	Turicibacter_sanguinis	Spec	Microb
+Firmicutes_bacterium_CAG_110	Firmicutes_bacterium_CAG_110	Spec	Microb
+Firmicutes_bacterium_CAG_145	Firmicutes_bacterium_CAG_145	Spec	Microb
+Firmicutes_bacterium_CAG_170	Firmicutes_bacterium_CAG_170	Spec	Microb
+Firmicutes_bacterium_CAG_83	Firmicutes_bacterium_CAG_83	Spec	Microb
+Firmicutes_bacterium_CAG_95	Firmicutes_bacterium_CAG_95	Spec	Microb
+Phascolarctobacterium_faecium	Phascolarctobacterium_faecium	Spec	Microb
+Megamonas_funiformis	Megamonas_funiformis	Spec	Microb
+Megamonas_hypermegale	Megamonas_hypermegale	Spec	Microb
+Allisonella_histaminiformans	Allisonella_histaminiformans	Spec	Microb
+Dialister_invisus	Dialister_invisus	Spec	Microb
+Dialister_sp_CAG_357	Dialister_sp_CAG_357	Spec	Microb
+Megasphaera_elsdenii	Megasphaera_elsdenii	Spec	Microb
+Veillonella_atypica	Veillonella_atypica	Spec	Microb
+Veillonella_dispar	Veillonella_dispar	Spec	Microb
+Veillonella_infantium	Veillonella_infantium	Spec	Microb
+Veillonella_parvula	Veillonella_parvula	Spec	Microb
+Veillonella_rogosae	Veillonella_rogosae	Spec	Microb
+Veillonella_sp_T11011_6	Veillonella_sp_T11011_6	Spec	Microb
+Veillonella_tobetsuensis	Veillonella_tobetsuensis	Spec	Microb
+Parvimonas_micra	Parvimonas_micra	Spec	Microb
+Fusobacterium_mortiferum	Fusobacterium_mortiferum	Spec	Microb
+Fusobacterium_varium	Fusobacterium_varium	Spec	Microb
+Oxalobacter_formigenes	Oxalobacter_formigenes	Spec	Microb
+Parasutterella_excrementihominis	Parasutterella_excrementihominis	Spec	Microb
+Sutterella_parvirubra	Sutterella_parvirubra	Spec	Microb
+Turicimonas_muris	Turicimonas_muris	Spec	Microb
+Bilophila_wadsworthia	Bilophila_wadsworthia	Spec	Microb
+Citrobacter_freundii	Citrobacter_freundii	Spec	Microb
+Citrobacter_portucalensis	Citrobacter_portucalensis	Spec	Microb
+Citrobacter_youngae	Citrobacter_youngae	Spec	Microb
+Enterobacter_cloacae_complex	Enterobacter_cloacae_complex	Spec	Microb
+Escherichia_coli	Escherichia_coli	Spec	Microb
+Klebsiella_pneumoniae	Klebsiella_pneumoniae	Spec	Microb
+Klebsiella_quasipneumoniae	Klebsiella_quasipneumoniae	Spec	Microb
+Klebsiella_variicola	Klebsiella_variicola	Spec	Microb
+Haemophilus_parainfluenzae	Haemophilus_parainfluenzae	Spec	Microb
+Haemophilus_sp_HMSC71H05	Haemophilus_sp_HMSC71H05	Spec	Microb
+Proteobacteria_bacterium_CAG_139	Proteobacteria_bacterium_CAG_139	Spec	Microb
+Cloacibacillus_evryensis	Cloacibacillus_evryensis	Spec	Microb
+Cloacibacillus_porcorum	Cloacibacillus_porcorum	Spec	Microb
+Pyramidobacter_piscolens	Pyramidobacter_piscolens	Spec	Microb
+Akkermansia_muciniphila	Akkermansia_muciniphila	Spec	Microb
+Klebsiella_virus_KP34	Klebsiella_virus_KP34	Spec	Microb
+Streptococcus_phage_PH10	Streptococcus_phage_PH10	Spec	Microb
+Streptococcus_phage_SM1	Streptococcus_phage_SM1	Spec	Microb
+Cyprinid_herpesvirus_3	Cyprinid_herpesvirus_3	Spec	Microb
+Ceramides.cluster.1	Ceramides-cluster1	Metabo_cluster	Metabo
+Ceramides.cluster.2	Ceramides-cluster2	Metabo_cluster	Metabo
+Ceramides.cluster.4	Ceramides-cluster4	Metabo_cluster	Metabo
+Cholesteryl esters.cluster.1	Cholesteryl.esters-cluster1	Metabo_cluster	Metabo
+Cholesteryl esters.cluster.2	Cholesteryl.esters-cluster2	Metabo_cluster	Metabo
+Cholesteryl esters.cluster.3	Cholesteryl.esters-cluster3	Metabo_cluster	Metabo
+Diglycerides.cluster.2	Diglycerides-cluster2	Metabo_cluster	Metabo
+Dihexosylceramides.cluster.1	Dihexosylceramides-cluster1	Metabo_cluster	Metabo
+Dihexosylceramides.cluster.2	Dihexosylceramides-cluster2	Metabo_cluster	Metabo
+Hexosylceramides.cluster.1	Hexosylceramides-cluster1	Metabo_cluster	Metabo
+Hexosylceramides.cluster.2	Hexosylceramides-cluster2	Metabo_cluster	Metabo
+Lysophosphatidylcholines.cluster.1	Lysophosphatidylcholines-cluster1	Metabo_cluster	Metabo
+Lysophosphatidylcholines.cluster.2	Lysophosphatidylcholines-cluster2	Metabo_cluster	Metabo
+Lysophosphatidylcholines.cluster.3	Lysophosphatidylcholines-cluster3	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.1	Phosphatidylcholines-cluster1	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.10	Phosphatidylcholines-cluster10	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.2	Phosphatidylcholines-cluster2	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.3	Phosphatidylcholines-cluster3	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.4	Phosphatidylcholines-cluster4	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.5	Phosphatidylcholines-cluster5	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.6	Phosphatidylcholines-cluster6	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.7	Phosphatidylcholines-cluster7	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.8	Phosphatidylcholines-cluster8	Metabo_cluster	Metabo
+Phosphatidylcholines.cluster.9	Phosphatidylcholines-cluster9	Metabo_cluster	Metabo
+Sphingomyelins.cluster.1	Sphingomyelins-cluster1	Metabo_cluster	Metabo
+Sphingomyelins.cluster.3	Sphingomyelins-cluster3	Metabo_cluster	Metabo
+Triglycerides.cluster.1	Triglycerides-cluster1	Metabo_cluster	Metabo
+Triglycerides.cluster.2	Triglycerides-cluster2	Metabo_cluster	Metabo
+Triglycerides.cluster.4	Triglycerides-cluster4	Metabo_cluster	Metabo
+Ceramides.cluster.3	Ceramides-cluster3	Metabo_cluster	Metabo
+Diglycerides.cluster.1	Diglycerides-cluster1	Metabo_cluster	Metabo
+Sphingomyelins.cluster.2	Sphingomyelins-cluster2	Metabo_cluster	Metabo
+Triglycerides.cluster.3	Triglycerides-cluster3	Metabo_cluster	Metabo
+Ala-Aminoacids	Ala-Aminoacids	Metabo_cluster	Metabo
+Arg-Aminoacids	Arg-Aminoacids	Metabo_cluster	Metabo
+Asn-Aminoacids	Asn-Aminoacids	Metabo_cluster	Metabo
+Gln-Aminoacids	Gln-Aminoacids	Metabo_cluster	Metabo
+Glu-Aminoacids	Glu-Aminoacids	Metabo_cluster	Metabo
+Gly-Aminoacids	Gly-Aminoacids	Metabo_cluster	Metabo
+His-Aminoacids	His-Aminoacids	Metabo_cluster	Metabo
+Ile-Aminoacids	Ile-Aminoacids	Metabo_cluster	Metabo
+Leu-Aminoacids	Leu-Aminoacids	Metabo_cluster	Metabo
+Lys-Aminoacids	Lys-Aminoacids	Metabo_cluster	Metabo
+Met-Aminoacids	Met-Aminoacids	Metabo_cluster	Metabo
+Phe-Aminoacids	Phe-Aminoacids	Metabo_cluster	Metabo
+Pro-Aminoacids	Pro-Aminoacids	Metabo_cluster	Metabo
+Ser-Aminoacids	Ser-Aminoacids	Metabo_cluster	Metabo
+Thr-Aminoacids	Thr-Aminoacids	Metabo_cluster	Metabo
+Trp-Aminoacids	Trp-Aminoacids	Metabo_cluster	Metabo
+Tyr-Aminoacids	Tyr-Aminoacids	Metabo_cluster	Metabo
+Val-Aminoacids	Val-Aminoacids	Metabo_cluster	Metabo
+1-Met-His-Aminoacids Related	1-Met-His-Aminoacids Related	Metabo_cluster	Metabo
+AABA-Aminoacids Related	AABA-Aminoacids Related	Metabo_cluster	Metabo
+ADMA-Aminoacids Related	ADMA-Aminoacids Related	Metabo_cluster	Metabo
+Cit-Aminoacids Related	Cit-Aminoacids Related	Metabo_cluster	Metabo
+Creatinine-Aminoacids Related	Creatinine-Aminoacids Related	Metabo_cluster	Metabo
+HArg-Aminoacids Related	HArg-Aminoacids Related	Metabo_cluster	Metabo
+HCys-Aminoacids Related	HCys-Aminoacids Related	Metabo_cluster	Metabo
+Kynurenine-Aminoacids Related	Kynurenine-Aminoacids Related	Metabo_cluster	Metabo
+Orn-Aminoacids Related	Orn-Aminoacids Related	Metabo_cluster	Metabo
+ProBetaine-Aminoacids Related	ProBetaine-Aminoacids Related	Metabo_cluster	Metabo
+Sarcosine-Aminoacids Related	Sarcosine-Aminoacids Related	Metabo_cluster	Metabo
+SDMA-Aminoacids Related	SDMA-Aminoacids Related	Metabo_cluster	Metabo
+t4-OH-Pro-Aminoacids Related	t4-OH-Pro-Aminoacids Related	Metabo_cluster	Metabo
+Taurine-Aminoacids Related	Taurine-Aminoacids Related	Metabo_cluster	Metabo
+beta-Ala-Biogenic Amines	beta-Ala-Biogenic Amines	Metabo_cluster	Metabo
+AconAcid-Carboxylic Acids	AconAcid-Carboxylic Acids	Metabo_cluster	Metabo
+Lac-Carboxylic Acids	Lac-Carboxylic Acids	Metabo_cluster	Metabo
+Cortisol-Hormones	Cortisol-Hormones	Metabo_cluster	Metabo
+3-IAA-Indoles Derivatives	3-IAA-Indoles Derivatives	Metabo_cluster	Metabo
+Choline-Vitamins & Cofactors	Choline-Vitamins & Cofactors	Metabo_cluster	Metabo
+C0-Acylcarnitines	C0-Acylcarnitines	Metabo_cluster	Metabo
+C2-Acylcarnitines	C2-Acylcarnitines	Metabo_cluster	Metabo
+C3-Acylcarnitines	C3-Acylcarnitines	Metabo_cluster	Metabo
+C14:1-Acylcarnitines	C14:1-Acylcarnitines	Metabo_cluster	Metabo
+Hex3Cer(d18:1/16:0)-Glycosylceramides	Hex3Cer(d18:1/16:0)-Glycosylceramides	Metabo_cluster	Metabo
+Hex3Cer(d18:1/24:1)-Glycosylceramides	Hex3Cer(d18:1/24:1)-Glycosylceramides	Metabo_cluster	Metabo
+Hex3Cer(d18:1_22:0)-Glycosylceramides	Hex3Cer(d18:1_22:0)-Glycosylceramides	Metabo_cluster	Metabo
+H1-Sugars	H1-Sugars	Metabo_cluster	Metabo
+Weight	Weight	Phen	Phen
+Height	Height	Phen	Phen
+BMI	BMI	Phen	Phen
+Waist	Waist	Phen	Phen
+WHR	WHR	Phen	Phen
+VAT	VAT	Phen	Phen
+SAT	SAT	Phen	Phen
+VFR	VFR	Phen	Phen
+TAT	TAT	Phen	Phen
+SBP	SBP	Phen	Phen
+DBP	DBP	Phen	Phen
+Fasting FFA	Fasting FFA	Phen	Phen
+TC	TC	Phen	Phen
+TG	TG	Phen	Phen
+HDL	HDL	Phen	Phen
+LDL	LDL	Phen	Phen
+FFA_AUC	FFA_AUC	Phen	Phen
+CRP	CRP	Phen	Phen
+Fasting glucose	Fasting glucose	Phen	Phen
+Fasting insulin	Fasting insulin	Phen	Phen
+Fasting C-peptide	Fasting C-peptide	Phen	Phen
+HbA1c	HbA1c	Phen	Phen
+Glucose_AUC	Glucose_AUC	Phen	Phen
+Insulin_AUC	Insulin_AUC	Phen	Phen
+C-peptide_AUC	C-peptide_AUC	Phen	Phen
+2h-glucose	2h-glucose	Phen	Phen
+HOMA-IR	HOMA-IR	Phen	Phen
+Matsuda index	Matsuda index	Phen	Phen
+Insulinogenic index	Insulinogenic index	Phen	Phen
+Disposition index	Disposition index	Phen	Phen
+AIRI	AIRI	Phen	Phen
+HIRI	HIRI	Phen	Phen
+MISI	MISI	Phen	Phen
+Mean glucose	Mean glucose	Phen	Phen
+CV of glucose	CV of glucose	Phen	Phen
+SD of glucose	SD of glucose	Phen	Phen
+TBR, <54mg/dl	TBR, <54mg/dl	Phen	Phen
+TBR, 54-69 mg/dl	TBR, 54-69 mg/dl	Phen	Phen
+TIR, 70-180 mg/dl	TIR, 70-180 mg/dl	Phen	Phen
+TAR, 181-250mg/dl	TAR, 181-250mg/dl	Phen	Phen
+TAR, >250mg/dl	TAR, >250mg/dl	Phen	Phen
+eA1c	eA1c	Phen	Phen
+MAGE	MAGE	Phen	Phen
+MODD	MODD	Phen	Phen
+HBGI	HBGI	Phen	Phen
+LBGI	LBGI	Phen	Phen
+Adipogenesis	Adipogenesis	BTM	Trans
+Allograft_rejection	Allograft rejection	BTM	Trans
+Androgen_response	Androgen response	BTM	Trans
+Angiogenesis	Angiogenesis	BTM	Trans
+Apical_junction	Apical junction	BTM	Trans
+Apical_surface	Apical surface	BTM	Trans
+Apoptosis	Apoptosis	BTM	Trans
+Bile_acid_metabolism	Bile acid metabolism	BTM	Trans
+Cholesterol_homeostasis	Cholesterol homeostasis	BTM	Trans
+Coagulation	Coagulation	BTM	Trans
+Complement	Complement	BTM	Trans
+DNA_repair	DNA repair	BTM	Trans
+E2f_targets	E2f targets	BTM	Trans
+Epithelial_mesenchymal_transition	Epithelial mesenchymal transition	BTM	Trans
+Estrogen_response	Estrogen response	BTM	Trans
+Fatty_acid_metabolism	Fatty acid metabolism	BTM	Trans
+G2m_checkpoint	G2m checkpoint	BTM	Trans
+Glycolysis	Glycolysis	BTM	Trans
+Hedgehog_signaling	Hedgehog signaling	BTM	Trans
+Heme_metabolism	Heme metabolism	BTM	Trans
+Hypoxia	Hypoxia	BTM	Trans
+IL2_STAT5_signaling	IL2-STAT5 signaling	BTM	Trans
+IL6_JAK_STAT3_signaling	IL6-JAK-STAT3 signaling	BTM	Trans
+Inflammatory_response	Inflammatory response	BTM	Trans
+IFN_alpha_response	IFN alpha response	BTM	Trans
+IFN_gamma_response	IFN gamma response	BTM	Trans
+Kras_signaling	Kras signaling	BTM	Trans
+Mitotic_spindle	Mitotic spindle	BTM	Trans
+mTORC1_signaling	mTORC1 signaling	BTM	Trans
+Myc_targets	Myc targets	BTM	Trans
+Myogenesis	Myogenesis	BTM	Trans
+Notch_signaling	Notch signaling	BTM	Trans
+Oxidative_phosphorylation	Oxidative phosphorylation	BTM	Trans
+P53_pathway	P53 pathway	BTM	Trans
+Pancreas_beta_cells	Pancreas beta cells	BTM	Trans
+Peroxisome	Peroxisome	BTM	Trans
+PI3K_AKT_mTOR_signaling	PI3K-AKT-mTOR signaling	BTM	Trans
+Protein_secretion	Protein secretion	BTM	Trans
+Reactive_oxygen_species_pathway	Reactive oxygen species pathway	BTM	Trans
+Spermatogenesis	Spermatogenesis	BTM	Trans
+TGF_beta_signaling	TGF beta signaling	BTM	Trans
+TNF_alpha_signaling_via_NF_kB	TNF alpha signaling via NF-kB	BTM	Trans
+Unfolded_protein_response	Unfolded protein response	BTM	Trans
+UV_response	UV response	BTM	Trans
+Wnt_beta_Catenin_signaling	Wnt/beta-Catenin signaling	BTM	Trans
+Xenobiotic_metabolism	Xenobiotic metabolism	BTM	Trans
+naive_B_cells	naive B-cells	BTM	Trans
+B_cells	B-cells	BTM	Trans
+Memory_B_cells	Memory B-cells	BTM	Trans
+Class_switched_memory_B_cells	Class-switched memory B-cells	BTM	Trans
+B_NSM	B NSM	BTM	Trans
+pro_B_cells	pro B-cells	BTM	Trans
+Plasma_cells	Plasma cells	BTM	Trans
+Basophils	Basophils	BTM	Trans
+MAIT	MAIT	BTM	Trans
+CD4+_T_cells	CD4+ T-cells	BTM	Trans
+CD4+_naive_T_cells	CD4+ naive T-cells	BTM	Trans
+CD4+_memory_T_cells	CD4+ memory T-cells	BTM	Trans
+CD4+_Tcm	CD4+ Tcm	BTM	Trans
+CD4+_Tem	CD4+ Tem	BTM	Trans
+CD8+_naive_T_cells	CD8+ naive T-cells	BTM	Trans
+CD8+_T_cells	CD8+ T-cells	BTM	Trans
+CD8+_Tcm	CD8+ Tcm	BTM	Trans
+CD8+_Tem	CD8+ Tem	BTM	Trans
+Neutrophils	Neutrophils	BTM	Trans
+NKT	NKT	BTM	Trans
+Mast_cells	Mast cells	BTM	Trans
+Myeloid_derived_suppressor_cell	Myeloid-derived suppressor cell	BTM	Trans
+NK_cells	NK cells	BTM	Trans
+Macrophages	Macrophages	BTM	Trans
+Macrophages_M1	Macrophages M1	BTM	Trans
+Macrophages_M2	Macrophages M2	BTM	Trans
+pDCs	pDCs	BTM	Trans
+cDC	cDC	BTM	Trans
+DC	DC	BTM	Trans
+immature_DC	immature DC	BTM	Trans
+activated_DC	activated DC	BTM	Trans
+Eosinophils	Eosinophils	BTM	Trans
+Hematopoietic_stem_cell	Hematopoietic stem cell	BTM	Trans
+Monocytes	Monocytes	BTM	Trans
+Monocytes_C	Monocytes C	BTM	Trans
+Monocytes_I	Monocytes I	BTM	Trans
+Monocytes_NC	Monocytes NC	BTM	Trans
+Th1_cells	Th1 cells	BTM	Trans
+Th2_cells	Th2 cells	BTM	Trans
+Tregs	Tregs	BTM	Trans
+targets_of_FOSL1_2	targets of FOSL1/2	BTM	Trans
+integrin_cell_surface_interactions__I_	integrin cell surface interactions (I)	BTM	Trans
+integrin_cell_surface_interactions__II_	integrin cell surface interactions (II)	BTM	Trans
+extracellular_matrix__I_	extracellular matrix (I)	BTM	Trans
+extracellular_matrix__II_	extracellular matrix (II)	BTM	Trans
+extracellular_matrix__III_	extracellular matrix (III)	BTM	Trans
+regulation_of_signal_transduction	regulation of signal transduction	BTM	Trans
+PLK1_signaling_events	PLK1 signaling events	BTM	Trans
+myeloid_cell_enriched_receptors_and_transporters	myeloid cell enriched receptors and transporters	BTM	Trans
+mitotic_cell_cycle___DNA_replication	mitotic cell cycle - DNA replication	BTM	Trans
+mitotic_cell_cycle_in_stimulated_CD4_T_cells	mitotic cell cycle in stimulated CD4 T cells	BTM	Trans
+cell_division_in_stimulated_CD4_T_cells	cell division in stimulated CD4 T cells	BTM	Trans
+mitotic_cell_cycle	mitotic cell cycle	BTM	Trans
+cell_division___E2F_transcription_network	cell division - E2F transcription network	BTM	Trans
+cell_cycle__II_	cell cycle (II)	BTM	Trans
+C_MYC_transcriptional_network	C-MYC transcriptional network	BTM	Trans
+cell_junction__GO_	cell junction (GO)	BTM	Trans
+Rho_GTPase_cycle	Rho GTPase cycle	BTM	Trans
+enriched_in_monocytes__I_	enriched in monocytes (I)	BTM	Trans
+regulation_of_antigen_presentation_and_immune_response	regulation of antigen presentation and immune response	BTM	Trans
+T_cell_activation_and_signaling	T cell activation and signaling	BTM	Trans
+mitotic_cell_division	mitotic cell division	BTM	Trans
+enriched_in_T_cells	enriched in T cells	BTM	Trans
+T_cell_activation	T cell activation	BTM	Trans
+enriched_in_NK_cells__I_	enriched in NK cells (I)	BTM	Trans
+T_cell_activation__III_	T cell activation (III)	BTM	Trans
+E2F_transcription_factor_network	E2F transcription factor network	BTM	Trans
+B_cell_development	B cell development	BTM	Trans
+E2F1_targets__Q3_	E2F1 targets (Q3)	BTM	Trans
+E2F1_targets__Q4_	E2F1 targets (Q4)	BTM	Trans
+blood_coagulation	blood coagulation	BTM	Trans
+formyl_peptide_receptor_mediated_neutrophil_response	formyl peptide receptor mediated neutrophil response	BTM	Trans
+CD28_costimulation	CD28 costimulation	BTM	Trans
+innate_activation_by_cytosolic_DNA_sensing	innate activation by cytosolic DNA sensing	BTM	Trans
+T_cell_differentiation	T cell differentiation	BTM	Trans
+Ran_mediated_mitosis	Ran mediated mitosis	BTM	Trans
+TLR_and_inflammatory_signaling	TLR and inflammatory signaling	BTM	Trans
+Hox_cluster_I	Hox cluster I	BTM	Trans
+Hox_cluster_II	Hox cluster II	BTM	Trans
+Hox_cluster_III	Hox cluster III	BTM	Trans
+Hox_cluster_IV	Hox cluster IV	BTM	Trans
+T_cell_differentiation_via_ITK_and_PKC	T cell differentiation via ITK and PKC	BTM	Trans
+AP_1_transcription_factor_network	AP-1 transcription factor network	BTM	Trans
+cell_adhesion__lymphocyte_homing_	cell adhesion (lymphocyte homing)	BTM	Trans
+mismatch_repair__I_	mismatch repair (I)	BTM	Trans
+mismatch_repair__II_	mismatch repair (II)	BTM	Trans
+RA__WNT__CSF_receptors_network__monocyte_	RA, WNT, CSF receptors network (monocyte)	BTM	Trans
+cell_activation__IL15__IL23__TNF_	cell activation (IL15, IL23, TNF)	BTM	Trans
+TLR8_BAFF_network	TLR8-BAFF network	BTM	Trans
+chemokine_cluster__I_	chemokine cluster (I)	BTM	Trans
+chemokine_cluster__II_	chemokine cluster (II)	BTM	Trans
+antigen_presentation__lipids_and_proteins_	antigen presentation (lipids and proteins)	BTM	Trans
+proinflammatory_cytokines_and_chemokines	proinflammatory cytokines and chemokines	BTM	Trans
+cell_movement__Adhesion___Platelet_activation	cell movement, Adhesion & Platelet activation	BTM	Trans
+cell_cycle_and_growth_arrest	cell cycle and growth arrest	BTM	Trans
+platelet_activation	platelet activation	BTM	Trans
+CORO1A_DEF6_network__I_	CORO1A-DEF6 network (I)	BTM	Trans
+KLF12_targets_network	KLF12 targets network	BTM	Trans
+CORO1A_DEF6_network__II_	CORO1A-DEF6 network (II)	BTM	Trans
+inflammatory_response	inflammatory response	BTM	Trans
+cytoskeletal_remodeling__enriched_for_SRF_targets_	cytoskeletal remodeling (enriched for SRF targets)	BTM	Trans
+signaling_in_T_cells__I_	signaling in T cells (I)	BTM	Trans
+signaling_in_T_cells__II_	signaling in T cells (II)	BTM	Trans
+T_cell_surface__activation	T cell surface, activation	BTM	Trans
+enriched_in_neutrophils	enriched in neutrophils	BTM	Trans
+endoplasmic_reticulum	endoplasmic reticulum	BTM	Trans
+cell_division	cell division	BTM	Trans
+chemokines_and_receptors	chemokines and receptors	BTM	Trans
+integrin_mediated_leukocyte_migration	integrin mediated leukocyte migration	BTM	Trans
+complement_and_other_receptors_in_DCs	complement and other receptors in DCs	BTM	Trans
+ATF_targets_network	ATF targets network	BTM	Trans
+myeloid__dendritic_cell_activation_via_NFkB__I_	myeloid, dendritic cell activation via NFkB (I)	BTM	Trans
+myeloid__dendritic_cell_activation_via_NFkB__II_	myeloid, dendritic cell activation via NFkB (II)	BTM	Trans
+T_cell_signaling_and_costimulation	T cell signaling and costimulation	BTM	Trans
+leukocyte_activation_and_migration	leukocyte activation and migration	BTM	Trans
+cell_division_stimulated_CD4+_T_cells	cell division stimulated CD4+ T cells	BTM	Trans
+enriched_in_B_cells	enriched in B cells	BTM	Trans
+enriched_in_B_cells__III_	enriched in B cells (III)	BTM	Trans
+enriched_in_B_cells__IV_	enriched in B cells (IV)	BTM	Trans
+enriched_in_B_cells__V_	enriched in B cells (V)	BTM	Trans
+transcription_regulation_in_cell_development	transcription regulation in cell development	BTM	Trans
+CD1_and_other_DC_receptors	CD1 and other DC receptors	BTM	Trans
+cell_adhesion	cell adhesion	BTM	Trans
+T_cell_activation__IV_	T cell activation (IV)	BTM	Trans
+inflammasome_receptors_and_signaling	inflammasome receptors and signaling	BTM	Trans
+BCR_signaling	BCR signaling	BTM	Trans
+suppression_of_MAPK_signaling	suppression of MAPK signaling	BTM	Trans
+immuregulation___monocytes__T_and_B_cells	immuregulation - monocytes, T and B cells	BTM	Trans
+B_cell_development_activation	B cell development/activation	BTM	Trans
+CCR1__7_and_cell_signaling	CCR1, 7 and cell signaling	BTM	Trans
+lymphocyte_generic_cluster	lymphocyte generic cluster	BTM	Trans
+enriched_in_NK_cells__II_	enriched in NK cells (II)	BTM	Trans
+enriched_in_NK_cells__KIR_cluster_	enriched in NK cells (KIR cluster)	BTM	Trans
+enriched_in_NK_cells__receptor_activation_	enriched in NK cells (receptor activation)	BTM	Trans
+T___B_cell_development__activation	T & B cell development, activation	BTM	Trans
+enriched_for_unknown_TF_motif_CTCNANGTGNY	enriched for unknown TF motif CTCNANGTGNY	BTM	Trans
+regulation_of_localization__GO_	regulation of localization (GO)	BTM	Trans
+enriched_in_activated_dendritic_cells_monocytes	enriched in activated dendritic cells/monocytes	BTM	Trans
+IL2__IL7__TCR_network	IL2, IL7, TCR network	BTM	Trans
+activated_dendritic_cells	activated dendritic cells	BTM	Trans
+RIG_1_like_receptor_signaling	RIG-1 like receptor signaling	BTM	Trans
+enriched_in_antigen_presentation__I_	enriched in antigen presentation (I)	BTM	Trans
+enriched_in_monocytes	enriched in monocytes	BTM	Trans
+transcriptional_targets_of_glucocorticoid_receptor	transcriptional targets of glucocorticoid receptor	BTM	Trans
+antiviral_IFN_signature	antiviral IFN signature	BTM	Trans
+DNA_repair	DNA repair	BTM	Trans
+collagen__TGFB_family_et_al	collagen, TGFB family et al	BTM	Trans
+myeloid_cell_cytokines__metallopeptidases_and_laminins	myeloid cell cytokines, metallopeptidases and laminins	BTM	Trans
+enriched_in_myeloid_cells_and_monocytes	enriched in myeloid cells and monocytes	BTM	Trans
+signal_transduction__plasma_membrane	signal transduction, plasma membrane	BTM	Trans
+enriched_in_naive_and_memory_B_cells	enriched in naive and memory B cells	BTM	Trans
+integrins_and_cell_adhesion	integrins and cell adhesion	BTM	Trans
+platelet_activation_and_degranulation	platelet activation and degranulation	BTM	Trans
+chemokines_and_inflammatory_molecules_in_myeloid_cells	chemokines and inflammatory molecules in myeloid cells	BTM	Trans
+proinflammatory_dendritic_cell__myeloid_cell_response	proinflammatory dendritic cell, myeloid cell response	BTM	Trans
+transmembrane_transport__I_	transmembrane transport (I)	BTM	Trans
+leukocyte_migration	leukocyte migration	BTM	Trans
+enriched_in_hepatocyte_nuclear_factors__I_	enriched in hepatocyte nuclear factors (I)	BTM	Trans
+enriched_in_hepatocyte_nuclear_factors__II_	enriched in hepatocyte nuclear factors (II)	BTM	Trans
+putative_targets_of_PAX3	putative targets of PAX3	BTM	Trans
+adhesion_and_migration__chemotaxis	adhesion and migration, chemotaxis	BTM	Trans
+lipid_metabolism__endoplasmic_reticulum	lipid metabolism, endoplasmic reticulum	BTM	Trans
+growth_factor_induced__enriched_in_nuclear_receptor_subfamily_4	growth factor induced, enriched in nuclear receptor subfamily 4	BTM	Trans
+enriched_in_antigen_presentation__II_	enriched in antigen presentation (II)	BTM	Trans
+enriched_in_antigen_presentation__III_	enriched in antigen presentation (III)	BTM	Trans
+Hox_cluster_V	Hox cluster V	BTM	Trans
+enriched_for_SMAD2_3_signaling	enriched for SMAD2/3 signaling	BTM	Trans
+phosphatidylinositol_signaling_system	phosphatidylinositol signaling system	BTM	Trans
+cell_cycle__III_	cell cycle (III)	BTM	Trans
+nuclear_pore_complex	nuclear pore complex	BTM	Trans
+nuclear_pore_complex__mitosis_	nuclear pore complex (mitosis)	BTM	Trans
+Hox_cluster_VI	Hox cluster VI	BTM	Trans
+receptors__cell_migration	receptors, cell migration	BTM	Trans
+axon_guidance	axon guidance	BTM	Trans
+viral_sensing___immunity;_IRF2_targets_network__I_	viral sensing & immunity; IRF2 targets network (I)	BTM	Trans
+viral_sensing___immunity;_IRF2_targets_network__II_	viral sensing & immunity; IRF2 targets network (II)	BTM	Trans
+complement_activation__I_	complement activation (I)	BTM	Trans
+complement_activation__II_	complement activation (II)	BTM	Trans
+glycerophospholipid_metabolism	glycerophospholipid metabolism	BTM	Trans
+cytokines___recepters_cluster	cytokines - recepters cluster	BTM	Trans
+cell_adhesion__GO_	cell adhesion (GO)	BTM	Trans
+enriched_in_monocytes__surface_	enriched in monocytes (surface)	BTM	Trans
+enriched_in_activated_dendritic_cells__I_	enriched in activated dendritic cells (I)	BTM	Trans
+enriched_for_cell_migration	enriched for cell migration	BTM	Trans
+enriched_in_B_cell_differentiation	enriched in B cell differentiation	BTM	Trans
+enriched_in_membrane_proteins	enriched in membrane proteins	BTM	Trans
+double_positive_thymocytes	double positive thymocytes	BTM	Trans
+type_I_interferon_response	type I interferon response	BTM	Trans
+inositol_phosphate_metabolism	inositol phosphate metabolism	BTM	Trans
+enriched_in_G_protein_coupled_receptors	enriched in G-protein coupled receptors	BTM	Trans
+recruitment_of_neutrophils	recruitment of neutrophils	BTM	Trans
+cell_adhesion__membrane	cell adhesion, membrane	BTM	Trans
+cell_cell_adhesion	cell cell adhesion	BTM	Trans
+Membrane__ER_proteins	Membrane, ER proteins	BTM	Trans
+enriched_in_plasma_membrane_proteins__I_	enriched in plasma membrane proteins (I)	BTM	Trans
+enriched_in_plasma_membrane_proteins__II_	enriched in plasma membrane proteins (II)	BTM	Trans
+enriched_for_ubiquitination	enriched for ubiquitination	BTM	Trans
+lysosomal_endosomal_proteins	lysosomal/endosomal proteins	BTM	Trans
+extracellular_matrix__complement	extracellular matrix, complement	BTM	Trans
+transmembrane_and_ion_transporters__I_	transmembrane and ion transporters (I)	BTM	Trans
+nuclear_pore__transport;_mRNA_splicing__processing	nuclear pore, transport; mRNA splicing, processing	BTM	Trans
+cell_cycle__ATP_binding	cell cycle, ATP binding	BTM	Trans
+cytoskeleton_actin__SRF_transcription_targets_	cytoskeleton/actin (SRF transcription targets)	BTM	Trans
+MHC_TLR7_TLR8_cluster	MHC-TLR7-TLR8 cluster	BTM	Trans
+intracellular_transport	intracellular transport	BTM	Trans
+innate_antiviral_response	innate antiviral response	BTM	Trans
+amino_acid_metabolism_and_transport	amino acid metabolism and transport	BTM	Trans
+transmembrane_transport__SLC_cluster_	transmembrane transport (SLC cluster)	BTM	Trans
+G_protein_coupled_receptors_cluster	G protein coupled receptors cluster	BTM	Trans
+plasma_cells___B_cells__immunoglobulins	plasma cells & B cells, immunoglobulins	BTM	Trans
+plasma_cells__immunoglobulins	plasma cells, immunoglobulins	BTM	Trans
+enriched_in_NK_cells__III_	enriched in NK cells (III)	BTM	Trans
+interferon_alpha_response__I_	interferon alpha response (I)	BTM	Trans
+leukocyte_differentiation	leukocyte differentiation	BTM	Trans
+plasma_membrane__cell_junction	plasma membrane, cell junction	BTM	Trans
+cell_junction	cell junction	BTM	Trans
+xenobiotic_metabolism	xenobiotic metabolism	BTM	Trans
+enriched_in_activated_dendritic_cells__II_	enriched in activated dendritic cells (II)	BTM	Trans
+enriched_in_cell_cycle	enriched in cell cycle	BTM	Trans
+enriched_in_dendritic_cells	enriched in dendritic cells	BTM	Trans
+mitosis__TF_motif_CCAATNNSNNNGCG_	mitosis (TF motif CCAATNNSNNNGCG)	BTM	Trans
+heme_biosynthesis__I_	heme biosynthesis (I)	BTM	Trans
+enriched_for_TF_motif_TTCNRGNNNNTTC	enriched for TF motif TTCNRGNNNNTTC	BTM	Trans
+erythrocyte_differentiation	erythrocyte differentiation	BTM	Trans
+cell_development	cell development	BTM	Trans
+enriched_for_promoter_motif_NATCACGTGAY__putative_SREBF1_targets_	enriched for promoter motif NATCACGTGAY (putative SREBF1 targets)	BTM	Trans
+enriched_for_TF_motif_PAX3	enriched for TF motif PAX3	BTM	Trans
+nucleotide_metabolism	nucleotide metabolism	BTM	Trans
+enriched_in_DNA_interacting_proteins	enriched in DNA interacting proteins	BTM	Trans
+metabolism_in_mitochondria__peroxisome	metabolism in mitochondria, peroxisome	BTM	Trans
+extracellular_region_cluster__GO_	extracellular region cluster (GO)	BTM	Trans
+transmembrane_transport__II_	transmembrane transport (II)	BTM	Trans
+muscle_contraction__SRF_targets	muscle contraction, SRF targets	BTM	Trans
+platelet_activation___actin_binding	platelet activation - actin binding	BTM	Trans
+platelet_activation___blood_coagulation	platelet activation & blood coagulation	BTM	Trans
+antigen_processing_and_presentation	antigen processing and presentation	BTM	Trans
+enriched_in_extracellular_matrix___associated_proteins	enriched in extracellular matrix & associated proteins	BTM	Trans
+chaperonin_mediated_protein_folding__I_	chaperonin mediated protein folding (I)	BTM	Trans
+chaperonin_mediated_protein_folding__II_	chaperonin mediated protein folding (II)	BTM	Trans
+Wnt_signaling_pathway	Wnt signaling pathway	BTM	Trans
+lysosome	lysosome	BTM	Trans
+extracellular_matrix__collagen	extracellular matrix, collagen	BTM	Trans
+purine_nucleotide_biosynthesis	purine nucleotide biosynthesis	BTM	Trans
+regulation_of_transcription__transcription_factors	regulation of transcription, transcription factors	BTM	Trans
+small_GTPase_mediated_signal_transduction	small GTPase mediated signal transduction	BTM	Trans
+respiratory_electron_transport_chain__mitochondrion_	respiratory electron transport chain (mitochondrion)	BTM	Trans
+heme_biosynthesis__II_	heme biosynthesis (II)	BTM	Trans
+metabolism_of_steroids	metabolism of steroids	BTM	Trans
+proteasome	proteasome	BTM	Trans
+translation_initiation	translation initiation	BTM	Trans
+olfactory_receptors	olfactory receptors	BTM	Trans
+cell_cycle__mitotic_phase	cell cycle, mitotic phase	BTM	Trans
+enriched_for_TF_motif_TNCATNTCCYR	enriched for TF motif TNCATNTCCYR	BTM	Trans
+transcription_elongation__RNA_polymerase_II	transcription elongation, RNA polymerase II	BTM	Trans
+mitochondrial_cluster	mitochondrial cluster	BTM	Trans
+golgi_membrane__II_	golgi membrane (II)	BTM	Trans
+enriched_in_calcium_signaling_proteins	enriched in calcium signaling proteins	BTM	Trans
+chromosome_Y_linked	chromosome Y linked	BTM	Trans
+translation_initiation_factor_3_complex	translation initiation factor 3 complex	BTM	Trans
+enriched_in_nuclear_pore_complex_interacting_proteins	enriched in nuclear pore complex interacting proteins	BTM	Trans
+spliceosome	spliceosome	BTM	Trans
+1CMET2-PWY	1CMET2-PWY: N10-formyl-tetrahydrofolate biosynthesis	specPWY	Metabo
+3-HYDROXYPHENYLACETATE-DEGRADATION-PWY	3-HYDROXYPHENYLACETATE-DEGRADATION-PWY: 4-hydroxyphenylacetate degradation	specPWY	Metabo
+7ALPHADEHYDROX-PWY	7ALPHADEHYDROX-PWY: cholate degradation (bacteria, anaerobic)	specPWY	Metabo
+AEROBACTINSYN-PWY	AEROBACTINSYN-PWY: aerobactin biosynthesis	specPWY	Metabo
+ALL-CHORISMATE-PWY	ALL-CHORISMATE-PWY: superpathway of chorismate metabolism	specPWY	Metabo
+ALLANTOINDEG-PWY	ALLANTOINDEG-PWY: superpathway of allantoin degradation in yeast	specPWY	Metabo
+ANAEROFRUCAT-PWY	ANAEROFRUCAT-PWY: homolactic fermentation	specPWY	Metabo
+ANAGLYCOLYSIS-PWY	ANAGLYCOLYSIS-PWY: glycolysis III (from glucose)	specPWY	Metabo
+ARG+POLYAMINE-SYN	ARG+POLYAMINE-SYN: superpathway of arginine and polyamine biosynthesis	specPWY	Metabo
+ARGDEG-PWY	ARGDEG-PWY: superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation	specPWY	Metabo
+ARGININE-SYN4-PWY	ARGININE-SYN4-PWY: L-ornithine de novo  biosynthesis	specPWY	Metabo
+ARGORNPROST-PWY	ARGORNPROST-PWY: arginine, ornithine and proline interconversion	specPWY	Metabo
+ARGSYN-PWY	ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	specPWY	Metabo
+ARGSYNBSUB-PWY	ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	specPWY	Metabo
+ARO-PWY	ARO-PWY: chorismate biosynthesis I	specPWY	Metabo
+ASPASN-PWY	ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis	specPWY	Metabo
+AST-PWY	AST-PWY: L-arginine degradation II (AST pathway)	specPWY	Metabo
+BIOTIN-BIOSYNTHESIS-PWY	BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I	specPWY	Metabo
+BRANCHED-CHAIN-AA-SYN-PWY	BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched amino acid biosynthesis	specPWY	Metabo
+CALVIN-PWY	CALVIN-PWY: Calvin-Benson-Bassham cycle	specPWY	Metabo
+CATECHOL-ORTHO-CLEAVAGE-PWY	CATECHOL-ORTHO-CLEAVAGE-PWY: catechol degradation to &beta;-ketoadipate	specPWY	Metabo
+CENTFERM-PWY	CENTFERM-PWY: pyruvate fermentation to butanoate	specPWY	Metabo
+CITRULBIO-PWY	CITRULBIO-PWY: L-citrulline biosynthesis	specPWY	Metabo
+COA-PWY-1	COA-PWY-1: coenzyme A biosynthesis II (mammalian)	specPWY	Metabo
+COA-PWY	COA-PWY: coenzyme A biosynthesis I	specPWY	Metabo
+COBALSYN-PWY	COBALSYN-PWY: adenosylcobalamin salvage from cobinamide I	specPWY	Metabo
+CODH-PWY	CODH-PWY: reductive acetyl coenzyme A pathway	specPWY	Metabo
+COLANSYN-PWY	COLANSYN-PWY: colanic acid building blocks biosynthesis	specPWY	Metabo
+COMPLETE-ARO-PWY	COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis	specPWY	Metabo
+CRNFORCAT-PWY	CRNFORCAT-PWY: creatinine degradation I	specPWY	Metabo
+DAPLYSINESYN-PWY	DAPLYSINESYN-PWY: L-lysine biosynthesis I	specPWY	Metabo
+DENITRIFICATION-PWY	DENITRIFICATION-PWY: nitrate reduction I (denitrification)	specPWY	Metabo
+DENOVOPURINE2-PWY	DENOVOPURINE2-PWY: superpathway of purine nucleotides de novo biosynthesis II	specPWY	Metabo
+DHGLUCONATE-PYR-CAT-PWY	DHGLUCONATE-PYR-CAT-PWY: glucose degradation (oxidative)	specPWY	Metabo
+DTDPRHAMSYN-PWY	DTDPRHAMSYN-PWY: dTDP-L-rhamnose biosynthesis I	specPWY	Metabo
+ECASYN-PWY	ECASYN-PWY: enterobacterial common antigen biosynthesis	specPWY	Metabo
+ENTBACSYN-PWY	ENTBACSYN-PWY: enterobactin biosynthesis	specPWY	Metabo
+FAO-PWY	FAO-PWY: fatty acid &beta;-oxidation I	specPWY	Metabo
+FASYN-ELONG-PWY	FASYN-ELONG-PWY: fatty acid elongation -- saturated	specPWY	Metabo
+FASYN-INITIAL-PWY	FASYN-INITIAL-PWY: superpathway of fatty acid biosynthesis initiation (E. coli)	specPWY	Metabo
+FERMENTATION-PWY	FERMENTATION-PWY: mixed acid fermentation	specPWY	Metabo
+FOLSYN-PWY	FOLSYN-PWY: superpathway of tetrahydrofolate biosynthesis and salvage	specPWY	Metabo
+FUC-RHAMCAT-PWY	FUC-RHAMCAT-PWY: superpathway of fucose and rhamnose degradation	specPWY	Metabo
+FUCCAT-PWY	FUCCAT-PWY: fucose degradation	specPWY	Metabo
+GALACT-GLUCUROCAT-PWY	GALACT-GLUCUROCAT-PWY: superpathway of hexuronide and hexuronate degradation	specPWY	Metabo
+GALACTARDEG-PWY	GALACTARDEG-PWY: D-galactarate degradation I	specPWY	Metabo
+GALACTUROCAT-PWY	GALACTUROCAT-PWY: D-galacturonate degradation I	specPWY	Metabo
+GALLATE-DEGRADATION-I-PWY	GALLATE-DEGRADATION-I-PWY: gallate degradation II	specPWY	Metabo
+GLCMANNANAUT-PWY	GLCMANNANAUT-PWY: superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation	specPWY	Metabo
+GLUCARDEG-PWY	GLUCARDEG-PWY: D-glucarate degradation I	specPWY	Metabo
+GLUCARGALACTSUPER-PWY	GLUCARGALACTSUPER-PWY: superpathway of D-glucarate and D-galactarate degradation	specPWY	Metabo
+GLUCONEO-PWY	GLUCONEO-PWY: gluconeogenesis I	specPWY	Metabo
+GLUCOSE1PMETAB-PWY	GLUCOSE1PMETAB-PWY: glucose and glucose-1-phosphate degradation	specPWY	Metabo
+GLUCUROCAT-PWY	GLUCUROCAT-PWY: superpathway of &beta;-D-glucuronide and D-glucuronate degradation	specPWY	Metabo
+GLUDEG-I-PWY	GLUDEG-I-PWY: GABA shunt	specPWY	Metabo
+GLUTORN-PWY	GLUTORN-PWY: L-ornithine biosynthesis	specPWY	Metabo
+GLYCOCAT-PWY	GLYCOCAT-PWY: glycogen degradation I (bacterial)	specPWY	Metabo
+GLYCOGENSYNTH-PWY	GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	specPWY	Metabo
+GLYCOL-GLYOXDEG-PWY	GLYCOL-GLYOXDEG-PWY: superpathway of glycol metabolism and degradation	specPWY	Metabo
+GLYCOLYSIS-E-D	GLYCOLYSIS-E-D: superpathway of glycolysis and Entner-Doudoroff	specPWY	Metabo
+GLYCOLYSIS-TCA-GLYOX-BYPASS	GLYCOLYSIS-TCA-GLYOX-BYPASS: superpathway of glycolysis, pyruvate dehydrogenase, TCA, and glyoxylate bypass	specPWY	Metabo
+GLYCOLYSIS	GLYCOLYSIS: glycolysis I (from glucose 6-phosphate)	specPWY	Metabo
+GLYOXYLATE-BYPASS	GLYOXYLATE-BYPASS: glyoxylate cycle	specPWY	Metabo
+GOLPDLCAT-PWY	GOLPDLCAT-PWY: superpathway of glycerol degradation to 1,3-propanediol	specPWY	Metabo
+HCAMHPDEG-PWY	HCAMHPDEG-PWY: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-oxopent-4-enoate	specPWY	Metabo
+HEME-BIOSYNTHESIS-II	HEME-BIOSYNTHESIS-II: heme biosynthesis I (aerobic)	specPWY	Metabo
+HEMESYN2-PWY	HEMESYN2-PWY: heme biosynthesis II (anaerobic)	specPWY	Metabo
+HEXITOLDEGSUPER-PWY	HEXITOLDEGSUPER-PWY: superpathway of hexitol degradation (bacteria)	specPWY	Metabo
+HISDEG-PWY	HISDEG-PWY: L-histidine degradation I	specPWY	Metabo
+HISTSYN-PWY	HISTSYN-PWY: L-histidine biosynthesis	specPWY	Metabo
+HOMOSER-METSYN-PWY	HOMOSER-METSYN-PWY: L-methionine biosynthesis I	specPWY	Metabo
+HSERMETANA-PWY	HSERMETANA-PWY: L-methionine biosynthesis III	specPWY	Metabo
+ILEUSYN-PWY	ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	specPWY	Metabo
+KDO-NAGLIPASYN-PWY	KDO-NAGLIPASYN-PWY: superpathway of (Kdo)2-lipid A biosynthesis	specPWY	Metabo
+KETOGLUCONMET-PWY	KETOGLUCONMET-PWY: ketogluconate metabolism	specPWY	Metabo
+LACTOSECAT-PWY	LACTOSECAT-PWY: lactose and galactose degradation I	specPWY	Metabo
+LEU-DEG2-PWY	LEU-DEG2-PWY: L-leucine degradation I	specPWY	Metabo
+LIPASYN-PWY	LIPASYN-PWY: phospholipases	specPWY	Metabo
+LPSSYN-PWY	LPSSYN-PWY: superpathway of lipopolysaccharide biosynthesis	specPWY	Metabo
+LYSINE-AMINOAD-PWY	LYSINE-AMINOAD-PWY: L-lysine biosynthesis IV	specPWY	Metabo
+MET-SAM-PWY	MET-SAM-PWY: superpathway of S-adenosyl-L-methionine biosynthesis	specPWY	Metabo
+METH-ACETATE-PWY	METH-ACETATE-PWY: methanogenesis from acetate	specPWY	Metabo
+METHANOGENESIS-PWY	METHANOGENESIS-PWY: methanogenesis from H2 and CO2	specPWY	Metabo
+METHGLYUT-PWY	METHGLYUT-PWY: superpathway of methylglyoxal degradation	specPWY	Metabo
+METHYLGALLATE-DEGRADATION-PWY	METHYLGALLATE-DEGRADATION-PWY: methylgallate degradation	specPWY	Metabo
+METSYN-PWY	METSYN-PWY: L-homoserine and L-methionine biosynthesis	specPWY	Metabo
+NAD-BIOSYNTHESIS-II	NAD-BIOSYNTHESIS-II: NAD salvage pathway II	specPWY	Metabo
+NAGLIPASYN-PWY	NAGLIPASYN-PWY: lipid IVA biosynthesis	specPWY	Metabo
+NONMEVIPP-PWY	NONMEVIPP-PWY: methylerythritol phosphate pathway I	specPWY	Metabo
+NONOXIPENT-PWY	NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch)	specPWY	Metabo
+OANTIGEN-PWY	OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)	specPWY	Metabo
+ORNARGDEG-PWY	ORNARGDEG-PWY: superpathway of L-arginine and L-ornithine degradation	specPWY	Metabo
+ORNDEG-PWY	ORNDEG-PWY: superpathway of ornithine degradation	specPWY	Metabo
+P105-PWY	P105-PWY: TCA cycle IV (2-oxoglutarate decarboxylase)	specPWY	Metabo
+P108-PWY	P108-PWY: pyruvate fermentation to propanoate I	specPWY	Metabo
+P122-PWY	P122-PWY: heterolactic fermentation	specPWY	Metabo
+P124-PWY	P124-PWY: Bifidobacterium shunt	specPWY	Metabo
+P125-PWY	P125-PWY: superpathway of (R,R)-butanediol biosynthesis	specPWY	Metabo
+P161-PWY	P161-PWY: acetylene degradation	specPWY	Metabo
+P162-PWY	P162-PWY: L-glutamate degradation V (via hydroxyglutarate)	specPWY	Metabo
+P163-PWY	P163-PWY: L-lysine fermentation to acetate and butanoate	specPWY	Metabo
+P164-PWY	P164-PWY: purine nucleobases degradation I (anaerobic)	specPWY	Metabo
+P165-PWY	P165-PWY: superpathway of purines degradation in plants	specPWY	Metabo
+P185-PWY	P185-PWY: formaldehyde assimilation III (dihydroxyacetone cycle)	specPWY	Metabo
+P221-PWY	P221-PWY: octane oxidation	specPWY	Metabo
+P23-PWY	P23-PWY: reductive TCA cycle I	specPWY	Metabo
+P241-PWY	P241-PWY: coenzyme B biosynthesis	specPWY	Metabo
+P4-PWY	P4-PWY: superpathway of L-lysine, L-threonine and L-methionine biosynthesis I	specPWY	Metabo
+P42-PWY	P42-PWY: incomplete reductive TCA cycle	specPWY	Metabo
+P441-PWY	P441-PWY: superpathway of N-acetylneuraminate degradation	specPWY	Metabo
+P461-PWY	P461-PWY: hexitol fermentation to lactate, formate, ethanol and acetate	specPWY	Metabo
+P562-PWY	P562-PWY: myo-inositol degradation I	specPWY	Metabo
+P621-PWY	P621-PWY: nylon-6 oligomer degradation	specPWY	Metabo
+PANTO-PWY	PANTO-PWY: phosphopantothenate biosynthesis I	specPWY	Metabo
+PANTOSYN-PWY	PANTOSYN-PWY: pantothenate and coenzyme A biosynthesis I	specPWY	Metabo
+PENTOSE-P-PWY	PENTOSE-P-PWY: pentose phosphate pathway	specPWY	Metabo
+PEPTIDOGLYCANSYN-PWY	PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	specPWY	Metabo
+PHOSLIPSYN-PWY	PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)	specPWY	Metabo
+PHOTOALL-PWY	PHOTOALL-PWY: oxygenic photosynthesis	specPWY	Metabo
+POLYAMINSYN3-PWY	POLYAMINSYN3-PWY: superpathway of polyamine biosynthesis II	specPWY	Metabo
+POLYAMSYN-PWY	POLYAMSYN-PWY: superpathway of polyamine biosynthesis I	specPWY	Metabo
+POLYISOPRENSYN-PWY	POLYISOPRENSYN-PWY: polyisoprenoid biosynthesis (E. coli)	specPWY	Metabo
+PPGPPMET-PWY	PPGPPMET-PWY: ppGpp biosynthesis	specPWY	Metabo
+PROPFERM-PWY	PROPFERM-PWY: L-alanine fermentation to propanoate and acetate	specPWY	Metabo
+PROTOCATECHUATE-ORTHO-CLEAVAGE-PWY	PROTOCATECHUATE-ORTHO-CLEAVAGE-PWY: protocatechuate degradation II (ortho-cleavage pathway)	specPWY	Metabo
+PRPP-PWY	PRPP-PWY: superpathway of histidine, purine, and pyrimidine biosynthesis	specPWY	Metabo
+PWY-101	PWY-101: photosynthesis light reactions	specPWY	Metabo
+PWY-1042	PWY-1042: glycolysis IV (plant cytosol)	specPWY	Metabo
+PWY-1269	PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis I	specPWY	Metabo
+PWY-1361	PWY-1361: benzoyl-CoA degradation I (aerobic)	specPWY	Metabo
+PWY-1501	PWY-1501: mandelate degradation I	specPWY	Metabo
+PWY-1541	PWY-1541: superpathway of taurine degradation	specPWY	Metabo
+PWY-1622	PWY-1622: formaldehyde assimilation I (serine pathway)	specPWY	Metabo
+PWY-181	PWY-181: photorespiration	specPWY	Metabo
+PWY-1861	PWY-1861: formaldehyde assimilation II (RuMP Cycle)	specPWY	Metabo
+PWY-2221	PWY-2221: Entner-Doudoroff pathway III (semi-phosphorylative)	specPWY	Metabo
+PWY-241	PWY-241: C4 photosynthetic carbon assimilation cycle, NADP-ME type	specPWY	Metabo
+PWY-2723	PWY-2723: trehalose degradation V	specPWY	Metabo
+PWY-2941	PWY-2941: L-lysine biosynthesis II	specPWY	Metabo
+PWY-2942	PWY-2942: L-lysine biosynthesis III	specPWY	Metabo
+PWY-3001	PWY-3001: superpathway of L-isoleucine biosynthesis I	specPWY	Metabo
+PWY-3781	PWY-3781: aerobic respiration I (cytochrome c)	specPWY	Metabo
+PWY-3801	PWY-3801: sucrose degradation II (sucrose synthase)	specPWY	Metabo
+PWY-3841	PWY-3841: folate transformations II	specPWY	Metabo
+PWY-4041	PWY-4041: &gamma;-glutamyl cycle	specPWY	Metabo
+PWY-4242	PWY-4242: pantothenate and coenzyme A biosynthesis III	specPWY	Metabo
+PWY-4321	PWY-4321: L-glutamate degradation IV	specPWY	Metabo
+PWY-4361	PWY-4361: S-methyl-5-thio-&alpha;-D-ribose 1-phosphate degradation	specPWY	Metabo
+PWY-4702	PWY-4702: phytate degradation I	specPWY	Metabo
+PWY-4722	PWY-4722: creatinine degradation II	specPWY	Metabo
+PWY-4981	PWY-4981: L-proline biosynthesis II (from arginine)	specPWY	Metabo
+PWY-4984	PWY-4984: urea cycle	specPWY	Metabo
+PWY-5004	PWY-5004: superpathway of L-citrulline metabolism	specPWY	Metabo
+PWY-5005	PWY-5005: biotin biosynthesis II	specPWY	Metabo
+PWY-5022	PWY-5022: 4-aminobutanoate degradation V	specPWY	Metabo
+PWY-5028	PWY-5028: L-histidine degradation II	specPWY	Metabo
+PWY-5030	PWY-5030: L-histidine degradation III	specPWY	Metabo
+PWY-5055	PWY-5055: nicotinate degradation III	specPWY	Metabo
+PWY-5067	PWY-5067: glycogen biosynthesis II (from UDP-D-Glucose)	specPWY	Metabo
+PWY-5079	PWY-5079: L-phenylalanine degradation III	specPWY	Metabo
+PWY-5080	PWY-5080: very long chain fatty acid biosynthesis I	specPWY	Metabo
+PWY-5083	PWY-5083: NAD/NADH phosphorylation and dephosphorylation	specPWY	Metabo
+PWY-5088	PWY-5088: L-glutamate degradation VIII (to propanoate)	specPWY	Metabo
+PWY-5097	PWY-5097: L-lysine biosynthesis VI	specPWY	Metabo
+PWY-5100	PWY-5100: pyruvate fermentation to acetate and lactate II	specPWY	Metabo
+PWY-5101	PWY-5101: L-isoleucine biosynthesis II	specPWY	Metabo
+PWY-5103	PWY-5103: L-isoleucine biosynthesis III	specPWY	Metabo
+PWY-5104	PWY-5104: L-isoleucine biosynthesis IV	specPWY	Metabo
+PWY-5121	PWY-5121: superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)	specPWY	Metabo
+PWY-5129	PWY-5129: sphingolipid biosynthesis (plants)	specPWY	Metabo
+PWY-5136	PWY-5136: fatty acid &beta;-oxidation II (peroxisome)	specPWY	Metabo
+PWY-5138	PWY-5138: unsaturated, even numbered fatty acid &beta;-oxidation	specPWY	Metabo
+PWY-5154	PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)	specPWY	Metabo
+PWY-5173	PWY-5173: superpathway of acetyl-CoA biosynthesis	specPWY	Metabo
+PWY-5177	PWY-5177: glutaryl-CoA degradation	specPWY	Metabo
+PWY-5178	PWY-5178: toluene degradation IV (aerobic) (via catechol)	specPWY	Metabo
+PWY-5180	PWY-5180: toluene degradation I (aerobic) (via o-cresol)	specPWY	Metabo
+PWY-5181	PWY-5181: toluene degradation III (aerobic) (via p-cresol)	specPWY	Metabo
+PWY-5182	PWY-5182: toluene degradation II (aerobic) (via 4-methylcatechol)	specPWY	Metabo
+PWY-5183	PWY-5183: superpathway of aerobic toluene degradation	specPWY	Metabo
+PWY-5188	PWY-5188: tetrapyrrole biosynthesis I (from glutamate)	specPWY	Metabo
+PWY-5189	PWY-5189: tetrapyrrole biosynthesis II (from glycine)	specPWY	Metabo
+PWY-5198	PWY-5198: factor 420 biosynthesis	specPWY	Metabo
+PWY-5265	PWY-5265: peptidoglycan biosynthesis II (staphylococci)	specPWY	Metabo
+PWY-5304	PWY-5304: superpathway of sulfur oxidation (Acidianus ambivalens)	specPWY	Metabo
+PWY-5306	PWY-5306: superpathway of thiosulfate metabolism (Desulfovibrio sulfodismutans)	specPWY	Metabo
+PWY-5345	PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)	specPWY	Metabo
+PWY-5347	PWY-5347: superpathway of L-methionine biosynthesis (transsulfuration)	specPWY	Metabo
+PWY-5367	PWY-5367: petroselinate biosynthesis	specPWY	Metabo
+PWY-5381	PWY-5381: pyridine nucleotide cycling (plants)	specPWY	Metabo
+PWY-5384	PWY-5384: sucrose degradation IV (sucrose phosphorylase)	specPWY	Metabo
+PWY-5392	PWY-5392: reductive TCA cycle II	specPWY	Metabo
+PWY-5415	PWY-5415: catechol degradation I (meta-cleavage pathway)	specPWY	Metabo
+PWY-5417	PWY-5417: catechol degradation III (ortho-cleavage pathway)	specPWY	Metabo
+PWY-5419	PWY-5419: catechol degradation to 2-oxopent-4-enoate II	specPWY	Metabo
+PWY-5420	PWY-5420: catechol degradation II (meta-cleavage pathway)	specPWY	Metabo
+PWY-5430	PWY-5430: meta cleavage pathway of aromatic compounds	specPWY	Metabo
+PWY-5431	PWY-5431: aromatic compounds degradation via &beta;-ketoadipate	specPWY	Metabo
+PWY-5464	PWY-5464: superpathway of cytosolic glycolysis (plants), pyruvate dehydrogenase and TCA cycle	specPWY	Metabo
+PWY-5484	PWY-5484: glycolysis II (from fructose 6-phosphate)	specPWY	Metabo
+PWY-5505	PWY-5505: L-glutamate and L-glutamine biosynthesis	specPWY	Metabo
+PWY-5509	PWY-5509: adenosylcobalamin biosynthesis from cobyrinate a,c-diamide I	specPWY	Metabo
+PWY-5514	PWY-5514: UDP-N-acetyl-D-galactosamine biosynthesis II	specPWY	Metabo
+PWY-5531	PWY-5531: chlorophyllide a biosynthesis II (anaerobic)	specPWY	Metabo
+PWY-5532	PWY-5532: adenosine nucleotides degradation IV	specPWY	Metabo
+PWY-5534	PWY-5534: propylene degradation	specPWY	Metabo
+PWY-561	PWY-561: superpathway of glyoxylate cycle and fatty acid degradation	specPWY	Metabo
+PWY-5647	PWY-5647: 2-nitrobenzoate degradation I	specPWY	Metabo
+PWY-5654	PWY-5654: 2-amino-3-carboxymuconate semialdehyde degradation to 2-oxopentenoate	specPWY	Metabo
+PWY-5656	PWY-5656: mannosylglycerate biosynthesis I	specPWY	Metabo
+PWY-5659	PWY-5659: GDP-mannose biosynthesis	specPWY	Metabo
+PWY-5667	PWY-5667: CDP-diacylglycerol biosynthesis I	specPWY	Metabo
+PWY-5675	PWY-5675: nitrate reduction V (assimilatory)	specPWY	Metabo
+PWY-5676	PWY-5676: acetyl-CoA fermentation to butanoate II	specPWY	Metabo
+PWY-5677	PWY-5677: succinate fermentation to butanoate	specPWY	Metabo
+PWY-5686	PWY-5686: UMP biosynthesis	specPWY	Metabo
+PWY-5690	PWY-5690: TCA cycle II (plants and fungi)	specPWY	Metabo
+PWY-5692	PWY-5692: allantoin degradation to glyoxylate II	specPWY	Metabo
+PWY-5695	PWY-5695: urate biosynthesis/inosine 5'-phosphate degradation	specPWY	Metabo
+PWY-5705	PWY-5705: allantoin degradation to glyoxylate III	specPWY	Metabo
+PWY-5723	PWY-5723: Rubisco shunt	specPWY	Metabo
+PWY-5724	PWY-5724: superpathway of atrazine degradation	specPWY	Metabo
+PWY-5747	PWY-5747: 2-methylcitrate cycle II	specPWY	Metabo
+PWY-5754	PWY-5754: 4-hydroxybenzoate biosynthesis I (eukaryotes)	specPWY	Metabo
+PWY-5791	PWY-5791: 1,4-dihydroxy-2-naphthoate biosynthesis II (plants)	specPWY	Metabo
+PWY-5837	PWY-5837: 1,4-dihydroxy-2-naphthoate biosynthesis I	specPWY	Metabo
+PWY-5838	PWY-5838: superpathway of menaquinol-8 biosynthesis I	specPWY	Metabo
+PWY-5840	PWY-5840: superpathway of menaquinol-7 biosynthesis	specPWY	Metabo
+PWY-5845	PWY-5845: superpathway of menaquinol-9 biosynthesis	specPWY	Metabo
+PWY-5850	PWY-5850: superpathway of menaquinol-6 biosynthesis I	specPWY	Metabo
+PWY-5855	PWY-5855: ubiquinol-7 biosynthesis (prokaryotic)	specPWY	Metabo
+PWY-5856	PWY-5856: ubiquinol-9 biosynthesis (prokaryotic)	specPWY	Metabo
+PWY-5857	PWY-5857: ubiquinol-10 biosynthesis (prokaryotic)	specPWY	Metabo
+PWY-5860	PWY-5860: superpathway of demethylmenaquinol-6 biosynthesis I	specPWY	Metabo
+PWY-5861	PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis	specPWY	Metabo
+PWY-5862	PWY-5862: superpathway of demethylmenaquinol-9 biosynthesis	specPWY	Metabo
+PWY-5863	PWY-5863: superpathway of phylloquinol biosynthesis	specPWY	Metabo
+PWY-5870	PWY-5870: ubiquinol-8 biosynthesis (eukaryotic)	specPWY	Metabo
+PWY-5871	PWY-5871: ubiquinol-9 biosynthesis (eukaryotic)	specPWY	Metabo
+PWY-5872	PWY-5872: ubiquinol-10 biosynthesis (eukaryotic)	specPWY	Metabo
+PWY-5873	PWY-5873: ubiquinol-7 biosynthesis (eukaryotic)	specPWY	Metabo
+PWY-5896	PWY-5896: superpathway of menaquinol-10 biosynthesis	specPWY	Metabo
+PWY-5897	PWY-5897: superpathway of menaquinol-11 biosynthesis	specPWY	Metabo
+PWY-5898	PWY-5898: superpathway of menaquinol-12 biosynthesis	specPWY	Metabo
+PWY-5899	PWY-5899: superpathway of menaquinol-13 biosynthesis	specPWY	Metabo
+PWY-5910	PWY-5910: superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)	specPWY	Metabo
+PWY-5913	PWY-5913: TCA cycle VI (obligate autotrophs)	specPWY	Metabo
+PWY-5918	PWY-5918: superpathay of heme biosynthesis from glutamate	specPWY	Metabo
+PWY-5920	PWY-5920: superpathway of heme biosynthesis from glycine	specPWY	Metabo
+PWY-5941	PWY-5941: glycogen degradation II (eukaryotic)	specPWY	Metabo
+PWY-5971	PWY-5971: palmitate biosynthesis II (bacteria and plants)	specPWY	Metabo
+PWY-5973	PWY-5973: cis-vaccenate biosynthesis	specPWY	Metabo
+PWY-5989	PWY-5989: stearate biosynthesis II (bacteria and plants)	specPWY	Metabo
+PWY-5994	PWY-5994: palmitate biosynthesis I (animals and fungi)	specPWY	Metabo
+PWY-6060	PWY-6060: malonate degradation II (biotin-dependent)	specPWY	Metabo
+PWY-6071	PWY-6071: superpathway of phenylethylamine degradation	specPWY	Metabo
+PWY-6074	PWY-6074: zymosterol biosynthesis	specPWY	Metabo
+PWY-6075	PWY-6075: ergosterol biosynthesis I	specPWY	Metabo
+PWY-6107	PWY-6107: chlorosalicylate degradation	specPWY	Metabo
+PWY-6113	PWY-6113: superpathway of mycolate biosynthesis	specPWY	Metabo
+PWY-6121	PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	specPWY	Metabo
+PWY-6122	PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	specPWY	Metabo
+PWY-6123	PWY-6123: inosine-5'-phosphate biosynthesis I	specPWY	Metabo
+PWY-6124	PWY-6124: inosine-5'-phosphate biosynthesis II	specPWY	Metabo
+PWY-6125	PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	specPWY	Metabo
+PWY-6126	PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II	specPWY	Metabo
+PWY-6138	PWY-6138: CMP-N-acetylneuraminate biosynthesis I (eukaryotes)	specPWY	Metabo
+PWY-6143	PWY-6143: CMP-pseudaminate biosynthesis	specPWY	Metabo
+PWY-6145	PWY-6145: superpathway of sialic acids and CMP-sialic acids biosynthesis	specPWY	Metabo
+PWY-6147	PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I	specPWY	Metabo
+PWY-6151	PWY-6151: S-adenosyl-L-methionine cycle I	specPWY	Metabo
+PWY-6163	PWY-6163: chorismate biosynthesis from 3-dehydroquinate	specPWY	Metabo
+PWY-6165	PWY-6165: chorismate biosynthesis II (archaea)	specPWY	Metabo
+PWY-6167	PWY-6167: flavin biosynthesis II (archaea)	specPWY	Metabo
+PWY-6168	PWY-6168: flavin biosynthesis III (fungi)	specPWY	Metabo
+PWY-6174	PWY-6174: mevalonate pathway II (archaea)	specPWY	Metabo
+PWY-6182	PWY-6182: superpathway of salicylate degradation	specPWY	Metabo
+PWY-6185	PWY-6185: 4-methylcatechol degradation (ortho cleavage)	specPWY	Metabo
+PWY-6210	PWY-6210: 2-aminophenol degradation	specPWY	Metabo
+PWY-6215	PWY-6215: 4-chlorobenzoate degradation	specPWY	Metabo
+PWY-621	PWY-621: sucrose degradation III (sucrose invertase)	specPWY	Metabo
+PWY-622	PWY-622: starch biosynthesis	specPWY	Metabo
+PWY-6263	PWY-6263: superpathway of menaquinol-8 biosynthesis II	specPWY	Metabo
+PWY-6270	PWY-6270: isoprene biosynthesis I	specPWY	Metabo
+PWY-6277	PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	specPWY	Metabo
+PWY-6282	PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)	specPWY	Metabo
+PWY-6284	PWY-6284: superpathway of unsaturated fatty acids biosynthesis (E. coli)	specPWY	Metabo
+PWY-6285	PWY-6285: superpathway of fatty acids biosynthesis (E. coli)	specPWY	Metabo
+PWY-6305	PWY-6305: putrescine biosynthesis IV	specPWY	Metabo
+PWY-6307	PWY-6307: L-tryptophan degradation X (mammalian, via tryptamine)	specPWY	Metabo
+PWY-6309	PWY-6309: L-tryptophan degradation XI (mammalian, via kynurenine)	specPWY	Metabo
+PWY-6313	PWY-6313: serotonin degradation	specPWY	Metabo
+PWY-6317	PWY-6317: galactose degradation I (Leloir pathway)	specPWY	Metabo
+PWY-6318	PWY-6318: L-phenylalanine degradation IV (mammalian, via side chain)	specPWY	Metabo
+PWY-6344	PWY-6344: L-ornithine degradation II (Stickland reaction)	specPWY	Metabo
+PWY-6349	PWY-6349: CDP-archaeol biosynthesis	specPWY	Metabo
+PWY-6352	PWY-6352: 3-phosphoinositide biosynthesis	specPWY	Metabo
+PWY-6353	PWY-6353: purine nucleotides degradation II (aerobic)	specPWY	Metabo
+PWY-6385	PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	specPWY	Metabo
+PWY-6386	PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	specPWY	Metabo
+PWY-6387	PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	specPWY	Metabo
+PWY-6396	PWY-6396: superpathway of 2,3-butanediol biosynthesis	specPWY	Metabo
+PWY-6435	PWY-6435: 4-hydroxybenzoate biosynthesis V	specPWY	Metabo
+PWY-6467	PWY-6467: Kdo transfer to lipid IVA III (Chlamydia)	specPWY	Metabo
+PWY-6470	PWY-6470: peptidoglycan biosynthesis V (&beta;-lactam resistance)	specPWY	Metabo
+PWY-6471	PWY-6471: peptidoglycan biosynthesis IV (Enterococcus faecium)	specPWY	Metabo
+PWY-6478	PWY-6478: GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis	specPWY	Metabo
+PWY-6507	PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation	specPWY	Metabo
+PWY-6519	PWY-6519: 8-amino-7-oxononanoate biosynthesis I	specPWY	Metabo
+PWY-6527	PWY-6527: stachyose degradation	specPWY	Metabo
+PWY-6531	PWY-6531: mannitol cycle	specPWY	Metabo
+PWY-6538	PWY-6538: caffeine degradation III (bacteria, via demethylation)	specPWY	Metabo
+PWY-6545	PWY-6545: pyrimidine deoxyribonucleotides de novo biosynthesis III	specPWY	Metabo
+PWY-6549	PWY-6549: L-glutamine biosynthesis III	specPWY	Metabo
+PWY-6562	PWY-6562: norspermidine biosynthesis	specPWY	Metabo
+PWY-6565	PWY-6565: superpathway of polyamine biosynthesis III	specPWY	Metabo
+PWY-6572	PWY-6572: chondroitin sulfate degradation I (bacterial)	specPWY	Metabo
+PWY-6588	PWY-6588: pyruvate fermentation to acetone	specPWY	Metabo
+PWY-6590	PWY-6590: superpathway of Clostridium acetobutylicum acidogenic fermentation	specPWY	Metabo
+PWY-6595	PWY-6595: superpathway of guanosine nucleotides degradation (plants)	specPWY	Metabo
+PWY-6598	PWY-6598: sciadonate biosynthesis	specPWY	Metabo
+PWY-6606	PWY-6606: guanosine nucleotides degradation II	specPWY	Metabo
+PWY-6608	PWY-6608: guanosine nucleotides degradation III	specPWY	Metabo
+PWY-6609	PWY-6609: adenine and adenosine salvage III	specPWY	Metabo
+PWY-6612	PWY-6612: superpathway of tetrahydrofolate biosynthesis	specPWY	Metabo
+PWY-6628	PWY-6628: superpathway of L-phenylalanine biosynthesis	specPWY	Metabo
+PWY-6629	PWY-6629: superpathway of L-tryptophan biosynthesis	specPWY	Metabo
+PWY-6630	PWY-6630: superpathway of L-tyrosine biosynthesis	specPWY	Metabo
+PWY-6641	PWY-6641: superpathway of sulfolactate degradation	specPWY	Metabo
+PWY-6690	PWY-6690: cinnamate and 3-hydroxycinnamate degradation to 2-oxopent-4-enoate	specPWY	Metabo
+PWY-6700	PWY-6700: queuosine biosynthesis	specPWY	Metabo
+PWY-6703	PWY-6703: preQ0 biosynthesis	specPWY	Metabo
+PWY-6708	PWY-6708: ubiquinol-8 biosynthesis (prokaryotic)	specPWY	Metabo
+PWY-6731	PWY-6731: starch degradation III	specPWY	Metabo
+PWY-6737	PWY-6737: starch degradation V	specPWY	Metabo
+PWY-6748	PWY-6748: nitrate reduction VII (denitrification)	specPWY	Metabo
+PWY-6749	PWY-6749: CMP-legionaminate biosynthesis I	specPWY	Metabo
+PWY-6785	PWY-6785: hydrogen production VIII	specPWY	Metabo
+PWY-6797	PWY-6797: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis II (archaea)	specPWY	Metabo
+PWY-6803	PWY-6803: phosphatidylcholine acyl editing	specPWY	Metabo
+PWY-6823	PWY-6823: molybdenum cofactor biosynthesis	specPWY	Metabo
+PWY-6837	PWY-6837: fatty acid beta-oxidation V (unsaturated, odd number, di-isomerase-dependent)	specPWY	Metabo
+PWY-6859	PWY-6859: all-trans-farnesol biosynthesis	specPWY	Metabo
+PWY-6876	PWY-6876: isopropanol biosynthesis	specPWY	Metabo
+PWY-6891	PWY-6891: thiazole biosynthesis II (Bacillus)	specPWY	Metabo
+PWY-6892	PWY-6892: thiazole biosynthesis I (E. coli)	specPWY	Metabo
+PWY-6895	PWY-6895: superpathway of thiamin diphosphate biosynthesis II	specPWY	Metabo
+PWY-6897	PWY-6897: thiamin salvage II	specPWY	Metabo
+PWY-6901	PWY-6901: superpathway of glucose and xylose degradation	specPWY	Metabo
+PWY-6906	PWY-6906: chitin derivatives degradation	specPWY	Metabo
+PWY-6936	PWY-6936: seleno-amino acid biosynthesis	specPWY	Metabo
+PWY-6953	PWY-6953: dTDP-3-acetamido-3,6-dideoxy-&alpha;-D-galactose biosynthesis	specPWY	Metabo
+PWY-6969	PWY-6969: TCA cycle V (2-oxoglutarate:ferredoxin oxidoreductase)	specPWY	Metabo
+PWY-6992	PWY-6992: 1,5-anhydrofructose degradation	specPWY	Metabo
+PWY-7003	PWY-7003: glycerol degradation to butanol	specPWY	Metabo
+PWY-7007	PWY-7007: methyl ketone biosynthesis	specPWY	Metabo
+PWY-7013	PWY-7013: L-1,2-propanediol degradation	specPWY	Metabo
+PWY-7031	PWY-7031: protein N-glycosylation (bacterial)	specPWY	Metabo
+PWY-7039	PWY-7039: phosphatidate metabolism, as a signaling molecule	specPWY	Metabo
+PWY-7046	PWY-7046: 4-coumarate degradation (anaerobic)	specPWY	Metabo
+PWY-7053	PWY-7053: docosahexaenoate biosynthesis I (lower eukaryotes)	specPWY	Metabo
+PWY-7090	PWY-7090: UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis	specPWY	Metabo
+PWY-7094	PWY-7094: fatty acid salvage	specPWY	Metabo
+PWY-7111	PWY-7111: pyruvate fermentation to isobutanol (engineered)	specPWY	Metabo
+PWY-7112	PWY-7112: 4-hydroxy-2-nonenal detoxification	specPWY	Metabo
+PWY-7115	PWY-7115: C4 photosynthetic carbon assimilation cycle, NAD-ME type	specPWY	Metabo
+PWY-7117	PWY-7117: C4 photosynthetic carbon assimilation cycle, PEPCK type	specPWY	Metabo
+PWY-7118	PWY-7118: chitin degradation to ethanol	specPWY	Metabo
+PWY-7124	PWY-7124: ethylene biosynthesis V (engineered)	specPWY	Metabo
+PWY-7159	PWY-7159: chlorophyllide a biosynthesis III (aerobic, light independent)	specPWY	Metabo
+PWY-7165	PWY-7165: L-ascorbate biosynthesis VI (engineered pathway)	specPWY	Metabo
+PWY-7184	PWY-7184: pyrimidine deoxyribonucleotides de novo biosynthesis I	specPWY	Metabo
+PWY-7187	PWY-7187: pyrimidine deoxyribonucleotides de novo biosynthesis II	specPWY	Metabo
+PWY-7196	PWY-7196: superpathway of pyrimidine ribonucleosides salvage	specPWY	Metabo
+PWY-7197	PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	specPWY	Metabo
+PWY-7198	PWY-7198: pyrimidine deoxyribonucleotides de novo biosynthesis IV	specPWY	Metabo
+PWY-7199	PWY-7199: pyrimidine deoxyribonucleosides salvage	specPWY	Metabo
+PWY-7200	PWY-7200: superpathway of pyrimidine deoxyribonucleoside salvage	specPWY	Metabo
+PWY-7204	PWY-7204: pyridoxal 5'-phosphate salvage II (plants)	specPWY	Metabo
+PWY-7208	PWY-7208: superpathway of pyrimidine nucleobases salvage	specPWY	Metabo
+PWY-7209	PWY-7209: superpathway of pyrimidine ribonucleosides degradation	specPWY	Metabo
+PWY-7210	PWY-7210: pyrimidine deoxyribonucleotides biosynthesis from CTP	specPWY	Metabo
+PWY-7211	PWY-7211: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis	specPWY	Metabo
+PWY-7218	PWY-7218: photosynthetic 3-hydroxybutanoate biosynthesis (engineered)	specPWY	Metabo
+PWY-7219	PWY-7219: adenosine ribonucleotides de novo biosynthesis	specPWY	Metabo
+PWY-7220	PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	specPWY	Metabo
+PWY-7221	PWY-7221: guanosine ribonucleotides de novo biosynthesis	specPWY	Metabo
+PWY-7222	PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	specPWY	Metabo
+PWY-7228	PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	specPWY	Metabo
+PWY-7229	PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I	specPWY	Metabo
+PWY-7234	PWY-7234: inosine-5'-phosphate biosynthesis III	specPWY	Metabo
+PWY-7235	PWY-7235: superpathway of ubiquinol-6 biosynthesis (eukaryotic)	specPWY	Metabo
+PWY-7237	PWY-7237: myo-, chiro- and scillo-inositol degradation	specPWY	Metabo
+PWY-7242	PWY-7242: D-fructuronate degradation	specPWY	Metabo
+PWY-7245	PWY-7245: superpathway NAD/NADP - NADH/NADPH interconversion (yeast)	specPWY	Metabo
+PWY-724	PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	specPWY	Metabo
+PWY-7254	PWY-7254: TCA cycle VII (acetate-producers)	specPWY	Metabo
+PWY-7268	PWY-7268: NAD/NADP-NADH/NADPH cytosolic interconversion (yeast)	specPWY	Metabo
+PWY-7269	PWY-7269: NAD/NADP-NADH/NADPH mitochondrial interconversion (yeast)	specPWY	Metabo
+PWY-7279	PWY-7279: aerobic respiration II (cytochrome c) (yeast)	specPWY	Metabo
+PWY-7282	PWY-7282: 4-amino-2-methyl-5-phosphomethylpyrimidine biosynthesis (yeast)	specPWY	Metabo
+PWY-7283	PWY-7283: wybutosine biosynthesis	specPWY	Metabo
+PWY-7286	PWY-7286: 7-(3-amino-3-carboxypropyl)-wyosine biosynthesis	specPWY	Metabo
+PWY-7288	PWY-7288: fatty acid &beta;-oxidation (peroxisome, yeast)	specPWY	Metabo
+PWY-7290	PWY-7290: Escherichia coli serotype O86 O-antigen biosynthesis	specPWY	Metabo
+PWY-7294	PWY-7294: xylose degradation IV	specPWY	Metabo
+PWY-7312	PWY-7312: dTDP-D-&beta;-fucofuranose biosynthesis	specPWY	Metabo
+PWY-7315	PWY-7315: dTDP-N-acetylthomosamine biosynthesis	specPWY	Metabo
+PWY-7316	PWY-7316: dTDP-N-acetylviosamine biosynthesis	specPWY	Metabo
+PWY-7317	PWY-7317: superpathway of dTDP-glucose-derived O-antigen building blocks biosynthesis	specPWY	Metabo
+PWY-7323	PWY-7323: superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis	specPWY	Metabo
+PWY-7328	PWY-7328: superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis	specPWY	Metabo
+PWY-7332	PWY-7332: superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis	specPWY	Metabo
+PWY-7337	PWY-7337: 10-cis-heptadecenoyl-CoA degradation (yeast)	specPWY	Metabo
+PWY-7338	PWY-7338: 10-trans-heptadecenoyl-CoA degradation (reductase-dependent, yeast)	specPWY	Metabo
+PWY-7345	PWY-7345: superpathway of anaerobic sucrose degradation	specPWY	Metabo
+PWY-7357	PWY-7357: thiamin formation from pyrithiamine and oxythiamine (yeast)	specPWY	Metabo
+PWY-7371	PWY-7371: 1,4-dihydroxy-6-naphthoate biosynthesis II	specPWY	Metabo
+PWY-7373	PWY-7373: superpathway of demethylmenaquinol-6 biosynthesis II	specPWY	Metabo
+PWY-7374	PWY-7374: 1,4-dihydroxy-6-naphthoate biosynthesis I	specPWY	Metabo
+PWY-7383	PWY-7383: anaerobic energy metabolism (invertebrates, cytosol)	specPWY	Metabo
+PWY-7384	PWY-7384: anaerobic energy metabolism (invertebrates, mitochondrial)	specPWY	Metabo
+PWY-7385	PWY-7385: 1,3-propanediol biosynthesis (engineered)	specPWY	Metabo
+PWY-7388	PWY-7388: octanoyl-[acyl-carrier protein] biosynthesis (mitochondria, yeast)	specPWY	Metabo
+PWY-7389	PWY-7389: superpathway of anaerobic energy metabolism (invertebrates)	specPWY	Metabo
+PWY-7391	PWY-7391: isoprene biosynthesis II (engineered)	specPWY	Metabo
+PWY-7392	PWY-7392: taxadiene biosynthesis (engineered)	specPWY	Metabo
+PWY-7399	PWY-7399: methylphosphonate degradation II	specPWY	Metabo
+PWY-7400	PWY-7400: L-arginine biosynthesis IV (archaebacteria)	specPWY	Metabo
+PWY-7409	PWY-7409: phospholipid remodeling (phosphatidylethanolamine, yeast)	specPWY	Metabo
+PWY-7411	PWY-7411: superpathway of phosphatidate biosynthesis (yeast)	specPWY	Metabo
+PWY-7413	PWY-7413: dTDP-6-deoxy-&alpha;-D-allose biosynthesis	specPWY	Metabo
+PWY-7420	PWY-7420: monoacylglycerol metabolism (yeast)	specPWY	Metabo
+PWY-7431	PWY-7431: aromatic biogenic amine degradation (bacteria)	specPWY	Metabo
+PWY-7446	PWY-7446: sulfoglycolysis	specPWY	Metabo
+PWY-7456	PWY-7456: mannan degradation	specPWY	Metabo
+PWY-7527	PWY-7527: L-methionine salvage cycle III	specPWY	Metabo
+PWY-7528	PWY-7528: L-methionine salvage cycle I (bacteria and plants)	specPWY	Metabo
+PWY-7539	PWY-7539: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis III (Chlamydia)	specPWY	Metabo
+PWY-7560	PWY-7560: methylerythritol phosphate pathway II	specPWY	Metabo
+PWY-7616	PWY-7616: methanol oxidation to carbon dioxide	specPWY	Metabo
+PWY-7619	PWY-7619: juniperonate biosynthesis	specPWY	Metabo
+PWY-7663	PWY-7663: gondoate biosynthesis (anaerobic)	specPWY	Metabo
+PWY-7664	PWY-7664: oleate biosynthesis IV (anaerobic)	specPWY	Metabo
+PWY-821	PWY-821: superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)	specPWY	Metabo
+PWY-841	PWY-841: superpathway of purine nucleotides de novo biosynthesis I	specPWY	Metabo
+PWY-922	PWY-922: mevalonate pathway I	specPWY	Metabo
+PWY0-1061	PWY0-1061: superpathway of L-alanine biosynthesis	specPWY	Metabo
+PWY0-1241	PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis	specPWY	Metabo
+PWY0-1261	PWY0-1261: anhydromuropeptides recycling	specPWY	Metabo
+PWY0-1277	PWY0-1277: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation	specPWY	Metabo
+PWY0-1296	PWY0-1296: purine ribonucleosides degradation	specPWY	Metabo
+PWY0-1297	PWY0-1297: superpathway of purine deoxyribonucleosides degradation	specPWY	Metabo
+PWY0-1298	PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	specPWY	Metabo
+PWY0-1319	PWY0-1319: CDP-diacylglycerol biosynthesis II	specPWY	Metabo
+PWY0-1338	PWY0-1338: polymyxin resistance	specPWY	Metabo
+PWY0-1415	PWY0-1415: superpathway of heme biosynthesis from uroporphyrinogen-III	specPWY	Metabo
+PWY0-1479	PWY0-1479: tRNA processing	specPWY	Metabo
+PWY0-1533	PWY0-1533: methylphosphonate degradation I	specPWY	Metabo
+PWY0-1586	PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	specPWY	Metabo
+PWY0-162	PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis	specPWY	Metabo
+PWY0-166	PWY0-166: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis (E. coli)	specPWY	Metabo
+PWY0-321	PWY0-321: phenylacetate degradation I (aerobic)	specPWY	Metabo
+PWY0-41	PWY0-41: allantoin degradation IV (anaerobic)	specPWY	Metabo
+PWY0-42	PWY0-42: 2-methylcitrate cycle I	specPWY	Metabo
+PWY0-781	PWY0-781: aspartate superpathway	specPWY	Metabo
+PWY0-845	PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage	specPWY	Metabo
+PWY0-862	PWY0-862: (5Z)-dodec-5-enoate biosynthesis	specPWY	Metabo
+PWY0-881	PWY0-881: superpathway of fatty acid biosynthesis I (E. coli)	specPWY	Metabo
+PWY1F-823	PWY1F-823: leucopelargonidin and leucocyanidin biosynthesis	specPWY	Metabo
+PWY1G-0	PWY1G-0: mycothiol biosynthesis	specPWY	Metabo
+PWY3DJ-35471	PWY3DJ-35471: L-ascorbate biosynthesis IV	specPWY	Metabo
+PWY3O-1109	PWY3O-1109: superpathway of 4-hydroxybenzoate biosynthesis (yeast)	specPWY	Metabo
+PWY3O-19	PWY3O-19: ubiquinol-6 biosynthesis from 4-hydroxybenzoate (eukaryotic)	specPWY	Metabo
+PWY3O-355	PWY3O-355: stearate biosynthesis III (fungi)	specPWY	Metabo
+PWY490-3	PWY490-3: nitrate reduction VI (assimilatory)	specPWY	Metabo
+PWY4FS-7	PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)	specPWY	Metabo
+PWY4FS-8	PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)	specPWY	Metabo
+PWY4LZ-257	PWY4LZ-257: superpathway of fermentation (Chlamydomonas reinhardtii)	specPWY	Metabo
+PWY5F9-12	PWY5F9-12: biphenyl degradation	specPWY	Metabo
+PWY66-201	PWY66-201: nicotine degradation IV	specPWY	Metabo
+PWY66-367	PWY66-367: ketogenesis	specPWY	Metabo
+PWY66-388	PWY66-388: fatty acid &alpha;-oxidation III	specPWY	Metabo
+PWY66-389	PWY66-389: phytol degradation	specPWY	Metabo
+PWY66-391	PWY66-391: fatty acid &beta;-oxidation VI (peroxisome)	specPWY	Metabo
+PWY66-398	PWY66-398: TCA cycle III (animals)	specPWY	Metabo
+PWY66-399	PWY66-399: gluconeogenesis III	specPWY	Metabo
+PWY66-400	PWY66-400: glycolysis VI (metazoan)	specPWY	Metabo
+PWY66-409	PWY66-409: superpathway of purine nucleotide salvage	specPWY	Metabo
+PWY66-422	PWY66-422: D-galactose degradation V (Leloir pathway)	specPWY	Metabo
+PWYG-321	PWYG-321: mycolate biosynthesis	specPWY	Metabo
+PYRIDNUCSAL-PWY	PYRIDNUCSAL-PWY: NAD salvage pathway I	specPWY	Metabo
+PYRIDNUCSYN-PWY	PYRIDNUCSYN-PWY: NAD biosynthesis I (from aspartate)	specPWY	Metabo
+PYRIDOXSYN-PWY	PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I	specPWY	Metabo
+REDCITCYC	REDCITCYC: TCA cycle VIII (helicobacter)	specPWY	Metabo
+RHAMCAT-PWY	RHAMCAT-PWY: L-rhamnose degradation I	specPWY	Metabo
+RIBOSYN2-PWY	RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)	specPWY	Metabo
+RUMP-PWY	RUMP-PWY: formaldehyde oxidation I	specPWY	Metabo
+SALVADEHYPOX-PWY	SALVADEHYPOX-PWY: adenosine nucleotides degradation II	specPWY	Metabo
+SER-GLYSYN-PWY	SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	specPWY	Metabo
+SO4ASSIM-PWY	SO4ASSIM-PWY: sulfate reduction I (assimilatory)	specPWY	Metabo
+SPHINGOLIPID-SYN-PWY	SPHINGOLIPID-SYN-PWY: sphingolipid biosynthesis (yeast)	specPWY	Metabo
+SULFATE-CYS-PWY	SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis	specPWY	Metabo
+TCA-GLYOX-BYPASS	TCA-GLYOX-BYPASS: superpathway of glyoxylate bypass and TCA	specPWY	Metabo
+TCA	TCA: TCA cycle I (prokaryotic)	specPWY	Metabo
+TEICHOICACID-PWY	TEICHOICACID-PWY: teichoic acid (poly-glycerol) biosynthesis	specPWY	Metabo
+THISYN-PWY	THISYN-PWY: superpathway of thiamin diphosphate biosynthesis I	specPWY	Metabo
+THISYNARA-PWY	THISYNARA-PWY: superpathway of thiamin diphosphate biosynthesis III (eukaryotes)	specPWY	Metabo
+THREOCAT-PWY	THREOCAT-PWY: superpathway of L-threonine metabolism	specPWY	Metabo
+THRESYN-PWY	THRESYN-PWY: superpathway of L-threonine biosynthesis	specPWY	Metabo
+TRNA-CHARGING-PWY	TRNA-CHARGING-PWY: tRNA charging	specPWY	Metabo
+TRPSYN-PWY	TRPSYN-PWY: L-tryptophan biosynthesis	specPWY	Metabo
+TYRFUMCAT-PWY	TYRFUMCAT-PWY: L-tyrosine degradation I	specPWY	Metabo
+UBISYN-PWY	UBISYN-PWY: superpathway of ubiquinol-8 biosynthesis (prokaryotic)	specPWY	Metabo
+UDPNACETYLGALSYN-PWY	UDPNACETYLGALSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis II	specPWY	Metabo
+UDPNAGSYN-PWY	UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	specPWY	Metabo
+URDEGR-PWY	URDEGR-PWY: superpathway of allantoin degradation in plants	specPWY	Metabo
+URSIN-PWY	URSIN-PWY: ureide biosynthesis	specPWY	Metabo
+VALSYN-PWY	VALSYN-PWY: L-valine biosynthesis	specPWY	Metabo
